@@ -603,7 +603,8 @@
       "legendText": "(V) Vegetarian (VG) Vegan (D) Dairy (G) Gluten (N) Nuts (E) Egg (S) Seafood (R) Raw",
       "showHeader": true,
       "textSize": "xs",
-      "density": "compact"
+      "density": "compact",
+      "noLogo": true
      }
     },
     {
@@ -671,7 +672,7 @@
          "price": "26"
         }
        ],
-       "gapTop": 21.5
+       "gapTop": 20.0
       },
       {
        "title": "Soft Drinks",
@@ -721,7 +722,7 @@
          "price": "40"
         }
        ],
-       "gapTop": 20.5
+       "gapTop": 19.5
       },
       {
        "title": "Water",
@@ -744,7 +745,7 @@
         }
        ],
        "colsText": "Small | Large",
-       "gapTop": 20.0
+       "gapTop": 20.5
       },
       {
        "title": "Coffee & Frappé",
@@ -788,7 +789,7 @@
          "price": "38"
         }
        ],
-       "gapTop": 25.5
+       "gapTop": 24.0
       },
       {
        "title": "Tea",
@@ -814,7 +815,7 @@
          "price": "20"
         }
        ],
-       "gapTop": 24.5
+       "gapTop": 24.0
       },
       {
        "title": "Coffee",
@@ -848,7 +849,7 @@
          "price": "21"
         }
        ],
-       "gapTop": 23.5
+       "gapTop": 24.0
       },
       {
        "title": "Fresh Fruit Juice",
@@ -870,7 +871,7 @@
          "price": "28"
         }
        ],
-       "gapTop": 24.5
+       "gapTop": 23.5
       },
       {
        "title": "White Wine",
@@ -1125,7 +1126,7 @@
          "desc": "Aperol, soda, prosecco, orange slice"
         }
        ],
-       "gapTop": 16.0
+       "gapTop": 14.5
       },
       {
        "title": "Bottled Beer",
@@ -1395,7 +1396,8 @@
       "footer_ar": "",
       "showHeader": true,
       "textSize": "xs",
-      "density": "compact"
+      "density": "compact",
+      "noLogo": true
      }
     },
     {

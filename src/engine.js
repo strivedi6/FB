@@ -59,7 +59,7 @@ const RIO={
  a4:{parLt:1,mx:40,cg:41,tw:37,footGap:4,txt:'#0C3144',pc:0,gap0:8,varLh:9,varDy:0,varPr:0,footW:515,top0:119.5,logoTop:30,logoH:40,band:40,bandGap:8.5,
      ban:22,banFs:12.5,banMb:8,banMbHd:8,bandSp:16,
      head:12.6,headLh:15,headPad:6.5,headMb:8.5,secGap:21,
-     name:8,nameLh:9,desc:6,descLh:7,dsMt:-1.5,gap:9.5,price:8,note:6,noteLh:8,noteMb:0,
+     name:8,nameLh:9,desc:6,descLh:7,dsMt:.5,gap:7.5,price:8,note:6,noteLh:8,noteMb:0,
      foot:8,footLs:.45,footLh:10,lab:5.4,labDy:2.5,nmW:131,org:6}};
 const rioGap=(P,pv)=>(pv&&(filled(pv.desc)||filled(pv.var))?P.gap:P.gap0)+(+(pv&&pv.after)||0);
 const rioP=S=>{if(!(S&&S.theme==='rio'))return null;const P=RIO[S.size]||RIO.a4,Z=SIZES[S.size]||SIZES.a4;P.textW=(Z.w-2*P.mx-P.cg)/2-P.tw;return P;};
@@ -188,7 +188,7 @@ T.menu={
     const best=search(true)||search(false);if(best)lp.placed=best;}
   }
   pages.forEach((p,i)=>{
-    const runHead=i===0?(RP?(logo?A(mg,RP.logoTop,innerW,'c','',`<img class="lgo" src="${logo}" style="height:${RP.logoH}pt" alt="">`):''):hdr?A(mg,mg,innerW,'',``,head(false)):''):S.logoOnly?'':
+    const runHead=i===0?(RP?(logo&&!S.noLogo?A(mg,RP.logoTop,innerW,'c','',`<img class="lgo" src="${logo}" style="height:${RP.logoH}pt" alt="">`):''):hdr?A(mg,mg,innerW,'',``,head(false)):''):S.logoOnly?'':
       A(mg,mg,innerW,'hd c rh',`font-size:${7*k}pt`,`${mix(o.name)} · ${mix(title)}`)+`<div class="rule a" style="left:${mg}pt;top:${mg+15*k}pt;width:${innerW}pt"></div>`;
     const cur=filled(S.currency)?A(mg,top(i)-12*k-(i===0?0:0),innerW,'hd r cur',`font-size:${6.6*k}pt`,esc(S.currency)):'';
     const body=p.placed.map(({b,x,y})=>`<div class="blk ${b.id?'hl':''} ${b.over?'ovf':''}" ${b.id?`data-id="${b.id}"`:''} style="left:${x}pt;top:${y.toFixed(2)}pt;width:${b.w}pt">${b.html}</div>`).join('');
