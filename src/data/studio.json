@@ -1,0 +1,2167 @@
+{
+ "hotels": [
+  {
+   "id": "dxbai",
+   "code": "DXBAI",
+   "name": "Embassy Suites by Hilton Dubai Business Bay",
+   "short": "Embassy Suites Business Bay",
+   "color": "#0E3A6B"
+  },
+  {
+   "id": "dxbpi",
+   "code": "DXBPI",
+   "name": "Hilton Garden Inn Dubai Business Bay",
+   "short": "Hilton Garden Inn Business Bay",
+   "color": "#1D5A47"
+  }
+ ],
+ "outlets": [
+  {
+   "id": "gy",
+   "hotel": "dxbai",
+   "name": "The Gourmet Yard",
+   "sub": "All-day dining and buffets",
+   "menus": [
+    {
+     "key": "food",
+     "name": "Food",
+     "preset": "food",
+     "title": "À LA CARTE",
+     "sample": true,
+     "sections": [
+      {
+       "title": "APPETIZERS",
+       "items": [
+        {
+         "name": "Sample dish name",
+         "desc": "Short description of the main ingredients and how the dish is prepared",
+         "price": "00",
+         "diet": [
+          "v"
+         ]
+        },
+        {
+         "name": "Sample dish name",
+         "desc": "Short description of the main ingredients and how the dish is prepared",
+         "price": "00",
+         "diet": [
+          "gf"
+         ]
+        },
+        {
+         "name": "Sample dish name",
+         "desc": "Short description of the main ingredients and how the dish is prepared",
+         "price": "00",
+         "diet": [
+          "sg"
+         ]
+        }
+       ]
+      },
+      {
+       "title": "MAIN COURSES",
+       "items": [
+        {
+         "name": "Sample dish name",
+         "desc": "Short description of the main ingredients and how the dish is prepared",
+         "price": "00"
+        },
+        {
+         "name": "Sample dish name",
+         "desc": "Short description of the main ingredients and how the dish is prepared",
+         "price": "00",
+         "diet": [
+          "sp"
+         ]
+        },
+        {
+         "name": "Sample dish name",
+         "desc": "Short description of the main ingredients and how the dish is prepared",
+         "price": "00",
+         "diet": [
+          "vg"
+         ]
+        }
+       ]
+      },
+      {
+       "title": "DESSERTS",
+       "items": [
+        {
+         "name": "Sample dessert name",
+         "desc": "Short description of the main ingredients",
+         "price": "00",
+         "diet": [
+          "v"
+         ]
+        },
+        {
+         "name": "Sample dessert name",
+         "desc": "Short description of the main ingredients",
+         "price": "00"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "drinks",
+     "name": "Beverages",
+     "preset": "drinks",
+     "title": "BEVERAGES",
+     "sample": true,
+     "sections": [
+      {
+       "title": "HOT BEVERAGES",
+       "items": [
+        {
+         "name": "Sample drink name",
+         "desc": "",
+         "price": "00"
+        },
+        {
+         "name": "Sample drink name",
+         "desc": "",
+         "price": "00"
+        },
+        {
+         "name": "Sample drink name",
+         "desc": "",
+         "price": "00"
+        }
+       ]
+      },
+      {
+       "title": "COLD BEVERAGES",
+       "items": [
+        {
+         "name": "Sample drink name",
+         "desc": "Optional short description",
+         "price": "00"
+        },
+        {
+         "name": "Sample drink name",
+         "desc": "",
+         "price": "00"
+        },
+        {
+         "name": "Sample drink name",
+         "desc": "",
+         "price": "00 / 00"
+        }
+       ]
+      },
+      {
+       "title": "SOFT DRINKS & WATER",
+       "items": [
+        {
+         "name": "Sample drink name",
+         "desc": "",
+         "price": "00"
+        },
+        {
+         "name": "Sample drink name",
+         "desc": "",
+         "price": "00"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "kids",
+     "name": "Kids",
+     "preset": "food",
+     "title": "KIDS MENU",
+     "sample": true,
+     "sections": [
+      {
+       "title": "LITTLE ONES",
+       "items": [
+        {
+         "name": "Sample kids dish",
+         "desc": "Short description",
+         "price": "00"
+        },
+        {
+         "name": "Sample kids dish",
+         "desc": "Short description",
+         "price": "00"
+        },
+        {
+         "name": "Sample kids dish",
+         "desc": "Short description",
+         "price": "00"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "buffet",
+     "name": "Buffet tags",
+     "preset": "buffet",
+     "title": "Buffet tags",
+     "sample": true,
+     "sections": [
+      {
+       "title": "HOT STATION",
+       "items": [
+        {
+         "name": "Sample dish 1",
+         "name_ar": "",
+         "qty": "1"
+        },
+        {
+         "name": "Sample dish 2",
+         "name_ar": "",
+         "qty": "1"
+        },
+        {
+         "name": "Sample dish 3",
+         "name_ar": "",
+         "qty": "1"
+        }
+       ]
+      },
+      {
+       "title": "COLD STATION",
+       "items": [
+        {
+         "name": "Sample dish 4",
+         "name_ar": "",
+         "qty": "1"
+        },
+        {
+         "name": "Sample dish 5",
+         "name_ar": "",
+         "qty": "1"
+        }
+       ]
+      },
+      {
+       "title": "DESSERTS",
+       "items": [
+        {
+         "name": "Sample dessert 1",
+         "name_ar": "",
+         "qty": "1"
+        },
+        {
+         "name": "Sample dessert 2",
+         "name_ar": "",
+         "qty": "1"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rio",
+   "hotel": "dxbai",
+   "name": "Rio Restaurant & Lounge",
+   "sub": "Restaurant and lounge",
+   "menus": [
+    {
+     "key": "food",
+     "name": "Food",
+     "preset": "food",
+     "title": "Food",
+     "sections": [
+      {
+       "title": "Appetizers",
+       "banner": true,
+       "items": []
+      },
+      {
+       "title": "Tappatizer",
+       "items": [
+        {
+         "name": "Prawn Ceviche",
+         "price": "55",
+         "desc": "Prawns marinated in lime, olive oil, salt, onion, tomato and cilantro",
+         "diet": [
+          "s"
+         ]
+        },
+        {
+         "name": "Tuna Tostadas",
+         "price": "49",
+         "desc": "Fresh yellowfin tuna and avocado on crispy corn tostadas with chipotle sauce",
+         "diet": [
+          "s",
+          "r"
+         ]
+        },
+        {
+         "name": "Guacamole Traditionale",
+         "price": "47",
+         "desc": "Avocado, tomato, onion, cilantro and lime, served with corn tortilla chips",
+         "diet": [
+          "v",
+          "d"
+         ]
+        },
+        {
+         "name": "Catalan Calamari",
+         "price": "47",
+         "desc": "Crispy baby calamari, smoked paprika, black pepper, and lime aioli",
+         "diet": [
+          "s"
+         ]
+        },
+        {
+         "name": "Queso Fundido",
+         "price": "39",
+         "desc": "Oven-baked Oaxaca cheese and beef chorizo with red peppers and jalapeños, served with flour tortillas",
+         "diet": [
+          "d"
+         ]
+        },
+        {
+         "name": "Jalapeño Poppers",
+         "price": "38",
+         "desc": "Jalapeños stuffed and fried with soft white cheese and picanto sauce",
+         "diet": [
+          "v",
+          "d"
+         ]
+        }
+       ],
+       "priceTop": true,
+       "textW": 265
+      },
+      {
+       "title": "Salad",
+       "items": [
+        {
+         "name": "Fuego Grill Salad",
+         "price": "79",
+         "desc": "Black angus beef strips, crumbed olives, tomato, capsicums, red chimichurri dressing",
+         "diet": [
+          "n",
+          "d"
+         ]
+        },
+        {
+         "name": "Ancient Grains",
+         "price": "76",
+         "desc": "Red quinoa, roasted butternut, avocado, edamame, feta cheese, cashew nuts",
+         "diet": [
+          "v",
+          "n",
+          "d"
+         ]
+        }
+       ],
+       "colBreak": true,
+       "priceTop": true,
+       "textW": 255
+      },
+      {
+       "title": "Mains",
+       "banner": true,
+       "items": []
+      },
+      {
+       "title": "Grilled & Baked",
+       "items": [
+        {
+         "name": "Picanha Strip Steak",
+         "price": "145",
+         "desc": "Charred beef rump steak with cilantro pesto and fries"
+        },
+        {
+         "name": "Seabass Veracruz",
+         "price": "139",
+         "desc": "Whole deboned grilled sea bass with tomato and olive Veracruz sauce",
+         "diet": [
+          "s"
+         ]
+        },
+        {
+         "name": "Seared Tuna",
+         "price": "110",
+         "desc": "Seared tuna steak, latino seasoning spices, mango cilantro salsa, lime and fries",
+         "diet": [
+          "s",
+          "r"
+         ]
+        },
+        {
+         "name": "Mestizo Chicken",
+         "price": "98",
+         "desc": "Marinated chicken skewers with peppers, red onion, jalapeños and chipotle-honey sauce"
+        },
+        {
+         "name": "Burger El Rio",
+         "price": "87",
+         "desc": "Black angus beef, tomato and caramelized onions, oaxaca cheese blend and pickles on a soft potato bun",
+         "diet": [
+          "d"
+         ]
+        },
+        {
+         "name": "Tacos",
+         "price": "",
+         "desc": "Soft-shell flour tortillas, tomato salsa, sour cream, guacamole, cilantro, lime",
+         "diet": [
+          "d"
+         ],
+         "var": "Black Angus Strip Steak | 72\nChipotle Chicken | 69\nLemon and Herb Prawn (S) | 65\nVerduras | 59"
+        },
+        {
+         "name": "Nachos",
+         "price": "",
+         "desc": "Corn chips layered with cheese sauce, peppers and fried onions, baked and served with guacamole, sour cream, tomato salsa and lime.",
+         "diet": [
+          "d",
+          "v"
+         ],
+         "var": "Pulled Beef Barbacoa | 72\nChicken Tinga | 69\nVerduras | 59"
+        }
+       ]
+      },
+      {
+       "title": "Side Dishes",
+       "items": [
+        {
+         "name": "Grilled Vegetables / French Fries / Sweet Potato Fries",
+         "price": "25"
+        },
+        {
+         "name": "Mexican Rice",
+         "price": "18"
+        },
+        {
+         "name": "Mexican Slaw",
+         "price": "15"
+        },
+        {
+         "name": "Pico De Gallo / Salsa Verde / Jalapeño & Lime",
+         "price": "12"
+        }
+       ]
+      },
+      {
+       "title": "Sizzling Fajitas",
+       "items": [
+        {
+         "name": "Carne Asada",
+         "price": "90",
+         "desc": "Grilled black angus strip steak, peppers, onion, cilantro, salsa"
+        },
+        {
+         "name": "Camarón",
+         "price": "82",
+         "desc": "Grilled prawns, peppers, onions, garlic, fajita spice, lemon, cilantro",
+         "diet": [
+          "s"
+         ]
+        },
+        {
+         "name": "Chipotle Chicken",
+         "price": "79",
+         "desc": "Chipotle chicken, peppers, onions, garlic, fajita spice, cilantro"
+        },
+        {
+         "name": "Verduras",
+         "price": "59",
+         "desc": "Roasted peppers, onions, corn, black beans, mushrooms and olives",
+         "diet": [
+          "v"
+         ]
+        }
+       ],
+       "note": "Fajitas served in a sizzling cast iron pan with guacamole, sour cream and flour tortillas",
+       "colBreak": true
+      },
+      {
+       "title": "Hand-Stretched Pizza",
+       "items": [
+        {
+         "name": "Mexican Meat Pizzacho",
+         "price": "89",
+         "desc": "Signature pulled beef barbacoa, beef chorizo, peppers, red onion, smoky BBQ sauce topped and baked with crispy nachos chips, served with guacamole and salsa",
+         "diet": [
+          "d"
+         ]
+        },
+        {
+         "name": "Buffalo Chicken Pizzacho",
+         "price": "86",
+         "desc": "Buffalo shredded chicken, peppers, red onion, sun-dried tomatoes topped and baked with crispy nachos chips, served with guacamole and salsa",
+         "diet": [
+          "d"
+         ]
+        },
+        {
+         "name": "El Hongo",
+         "price": "82",
+         "desc": "Forest mushrooms, red onions, mozzarella, chili flakes, truffle crème, rocca",
+         "diet": [
+          "v",
+          "d"
+         ]
+        },
+        {
+         "name": "Pepperoni Tuscana",
+         "price": "80",
+         "desc": "Tomato pizza sauce, mozzarella, beef pepperoni, mushroom, tomatoes, olives",
+         "diet": [
+          "d"
+         ],
+         "after": 11
+        },
+        {
+         "name": "Tradicionale",
+         "price": "69",
+         "desc": "Tomato pizza sauce, mozzarella, parmesan, oregano, basil, garlic butter crust",
+         "diet": [
+          "v",
+          "d"
+         ]
+        }
+       ],
+       "gapTop": 16.5
+      },
+      {
+       "title": "Desserts",
+       "banner": true,
+       "items": [
+        {
+         "name": "Tres Leches",
+         "price": "35",
+         "desc": "Traditional vanilla chiffon cake in sweet milk",
+         "diet": [
+          "d",
+          "g"
+         ]
+        },
+        {
+         "name": "Selection of Ice Cream & Sorbets",
+         "price": "35",
+         "desc": "Vanilla bean, strawberry, Belgian chocolate, pistachio and dulce de leche ice creams; guava and coconut sorbets",
+         "diet": [
+          "d",
+          "n"
+         ]
+        },
+        {
+         "name": "Exotic Fruits",
+         "price": "35",
+         "desc": "Watermelon, cantaloupe, pineapple, dragon fruit and berries"
+        },
+        {
+         "name": "Charred Piña",
+         "price": "32",
+         "desc": "Grilled pineapple ring on hazelnut crunch, passionfruit pineapple sauce and coconut Ice cream",
+         "diet": [
+          "g",
+          "d",
+          "n"
+         ]
+        },
+        {
+         "name": "Mexican Choco Flan",
+         "price": "39",
+         "desc": "Dark and rich chocolate cake, vanilla flan and caramel sauce",
+         "diet": [
+          "d",
+          "g"
+         ]
+        },
+        {
+         "name": "Churros Con Choco",
+         "price": "36",
+         "desc": "Crispy pastry fingers with chocolate and salted caramel sauces",
+         "diet": [
+          "d",
+          "g",
+          "e"
+         ]
+        }
+       ],
+       "textW": 216
+      }
+     ],
+     "settings": {
+      "theme": "rio",
+      "color": "#0C3144",
+      "accent": "#BE9662",
+      "tagStyle": "paren",
+      "logoOnly": true,
+      "band": 22,
+      "currency": "",
+      "legend": true,
+      "size": "a3",
+      "columns": 2,
+      "footer_en": "Consuming raw or undercooked meat, seafood, poultry or eggs may increase your risk of foodborne illness.\nFor those with special dietary requirements or allergies who may wish to know more about the food ingredients used, please ask a team member.\nAll the prices are in UAE Dirhams and inclusive of 5% VAT, 7% Municipality Fee and 10% Service Charge.",
+      "footer_ar": "",
+      "legendText": "(V) Vegetarian (VG) Vegan (D) Dairy (G) Gluten (N) Nuts (E) Egg (S) Seafood (R) Raw",
+      "showHeader": true,
+      "textSize": "xs",
+      "density": "compact"
+     }
+    },
+    {
+     "key": "drinks",
+     "name": "Beverages",
+     "preset": "drinks",
+     "title": "Beverages",
+     "sections": [
+      {
+       "title": "Smoothies",
+       "items": [
+        {
+         "name": "Mango Paradise",
+         "price": "39",
+         "desc": "Mango, pineapple, passion fruit"
+        },
+        {
+         "name": "Raspberry Love",
+         "price": "36",
+         "desc": "Raspberry, blueberry, banana"
+        },
+        {
+         "name": "Strawberry Split",
+         "price": "36",
+         "desc": "Strawberry, banana, papaya, cherry"
+        },
+        {
+         "name": "Tropicolada",
+         "price": "39",
+         "desc": "Coconut, pineapple, banana"
+        },
+        {
+         "name": "Green Machine",
+         "price": "39",
+         "desc": "Spinach, celery, broccoli, mango, banana, pineapple"
+        }
+       ],
+       "newPage": true
+      },
+      {
+       "title": "Iced Tea",
+       "items": [
+        {
+         "name": "Wild Hibiscus",
+         "price": "30"
+        },
+        {
+         "name": "Lemongrass",
+         "price": "30"
+        },
+        {
+         "name": "Peach and Basil",
+         "price": "26"
+        },
+        {
+         "name": "Passion Fruit",
+         "price": "26"
+        },
+        {
+         "name": "Strawberry",
+         "price": "26"
+        },
+        {
+         "name": "Lemon Mint",
+         "price": "26"
+        }
+       ],
+       "gapTop": 21.5
+      },
+      {
+       "title": "Soft Drinks",
+       "items": [
+        {
+         "name": "Coca-Cola",
+         "price": "18"
+        },
+        {
+         "name": "Coca-Cola Light",
+         "price": "18"
+        },
+        {
+         "name": "Coca-Cola Zero",
+         "price": "18"
+        },
+        {
+         "name": "Sprite",
+         "price": "18"
+        },
+        {
+         "name": "Fanta",
+         "price": "18"
+        },
+        {
+         "name": "Sprite Zero",
+         "price": "18"
+        },
+        {
+         "name": "Soda Water",
+         "price": "18"
+        },
+        {
+         "name": "Tonic Water",
+         "price": "18"
+        },
+        {
+         "name": "Ginger Ale",
+         "price": "18"
+        },
+        {
+         "name": "Red Bull (Sugar Free)",
+         "price": "40"
+        },
+        {
+         "name": "Red Bull",
+         "price": "40"
+        }
+       ],
+       "gapTop": 20.5
+      },
+      {
+       "title": "Water",
+       "items": [
+        {
+         "name": "Al Ain (Still Water)",
+         "price": "15 | 22"
+        },
+        {
+         "name": "Al Ain (Sparkling Water)",
+         "price": "17 | 25"
+        },
+        {
+         "name": "Acqua Panna",
+         "price": "18 | 30"
+        },
+        {
+         "name": "San Pellegrino",
+         "price": "21 | 32"
+        }
+       ],
+       "colsText": "Small | Large",
+       "gapTop": 20.0
+      },
+      {
+       "title": "Coffee & Frappé",
+       "items": [
+        {
+         "name": "Mocha",
+         "price": "35",
+         "desc": "Cold coffee, chocolate and vanilla mix"
+        },
+        {
+         "name": "Caramel",
+         "price": "35",
+         "desc": "Cold coffee and vanilla mix"
+        },
+        {
+         "name": "Chai",
+         "price": "35",
+         "desc": "Chai and vanilla mix"
+        },
+        {
+         "name": "Matcha",
+         "price": "35",
+         "desc": "Matcha and vanilla mix"
+        }
+       ],
+       "colBreak": true
+      },
+      {
+       "title": "Milkshakes",
+       "items": [
+        {
+         "name": "Chocolate Banana Salted Caramel",
+         "price": "38"
+        },
+        {
+         "name": "Cherry and Chocolate",
+         "price": "38"
+        },
+        {
+         "name": "Strawberry White Chocolate",
+         "price": "38"
+        }
+       ],
+       "gapTop": 25.5
+      },
+      {
+       "title": "Tea",
+       "items": [
+        {
+         "name": "Black Tea (English Breakfast, Earl Grey, Darjeeling)",
+         "price": "18"
+        },
+        {
+         "name": "Green Tea",
+         "price": "18"
+        },
+        {
+         "name": "Chamomile",
+         "price": "18"
+        },
+        {
+         "name": "Mint Green Tea",
+         "price": "18"
+        },
+        {
+         "name": "Moroccan Mint Tea",
+         "price": "20"
+        }
+       ],
+       "gapTop": 24.5
+      },
+      {
+       "title": "Coffee",
+       "items": [
+        {
+         "name": "Espresso",
+         "price": "15"
+        },
+        {
+         "name": "Double Espresso",
+         "price": "19"
+        },
+        {
+         "name": "Americano",
+         "price": "19"
+        },
+        {
+         "name": "Turkish Coffee",
+         "price": "18"
+        },
+        {
+         "name": "Cappuccino",
+         "price": "21"
+        },
+        {
+         "name": "Café Latte",
+         "price": "21"
+        },
+        {
+         "name": "Flat White",
+         "price": "21"
+        }
+       ],
+       "gapTop": 23.5
+      },
+      {
+       "title": "Fresh Fruit Juice",
+       "items": [
+        {
+         "name": "Apple",
+         "price": "26"
+        },
+        {
+         "name": "Pineapple",
+         "price": "28"
+        },
+        {
+         "name": "Orange",
+         "price": "28"
+        },
+        {
+         "name": "Watermelon",
+         "price": "28"
+        }
+       ],
+       "gapTop": 24.5
+      },
+      {
+       "title": "White Wine",
+       "items": [
+        {
+         "name": "DB Family Selection Pinot Grigio",
+         "price": "55 | 270",
+         "origin": "Australia"
+        },
+        {
+         "name": "Lodez Sauvignon Blanc",
+         "price": "55 | 290",
+         "origin": "France"
+        },
+        {
+         "name": "Gérard Bertrand Naturalys Chardonnay",
+         "price": "79 | 375",
+         "origin": "France"
+        },
+        {
+         "name": "Gérard Bertrand Orange\nGold Organic",
+         "price": "79 | 525",
+         "origin": "France"
+        },
+        {
+         "name": "Rèmole Bianco, Frescobaldi",
+         "price": "| 325",
+         "origin": "Italy"
+        },
+        {
+         "name": "Riesling ‘Dr L' QbA, Dr. Loosen",
+         "price": "| 395",
+         "origin": "Germany"
+        }
+       ],
+       "colsText": "Country | Glass | Bottle",
+       "newPage": true
+      },
+      {
+       "title": "Sparkling Wine",
+       "items": [
+        {
+         "name": "Gran Ventino Brut",
+         "price": "65 | 280",
+         "origin": "Italy"
+        },
+        {
+         "name": "Rosé, Grandial",
+         "price": "55 | 310",
+         "origin": "France"
+        },
+        {
+         "name": "Zonin Prosecco",
+         "price": "75 | 380",
+         "origin": "Italy"
+        },
+        {
+         "name": "Wild Idol Sparkling White",
+         "price": "85 | 549",
+         "origin": "Germany",
+         "pre": "(Non Alcoholic)"
+        }
+       ],
+       "colsText": "Country | Glass | Bottle",
+       "gapTop": 25.0
+      },
+      {
+       "title": "Champagne",
+       "items": [
+        {
+         "name": "N.V. Louis Roederer Théophile Brut",
+         "price": "375 | 1499",
+         "origin": "France"
+        },
+        {
+         "name": "Duval Leroy Brut NV",
+         "price": "375 | 1499",
+         "origin": "France"
+        },
+        {
+         "name": "Laurent-Perrier La Cuvée Brut NV",
+         "price": "| 1659",
+         "origin": "France"
+        },
+        {
+         "name": "Moët & Chandon Brut Impérial NV",
+         "price": "| 1659",
+         "origin": "France"
+        },
+        {
+         "name": "Veuve Clicquot Yellow Label",
+         "price": "| 1700",
+         "origin": "France",
+         "lgt": true
+        }
+       ],
+       "colsText": "Country | Glass | Bottle",
+       "gapTop": 23.0
+      },
+      {
+       "title": "Signature Cocktails",
+       "items": [
+        {
+         "name": "Rhubarb Berry Martini",
+         "price": "75",
+         "desc": "Vodka, lime juice, homemade raspberry syrup, apple juice"
+        },
+        {
+         "name": "Beet It",
+         "price": "75",
+         "desc": "Vodka, beetroot syrup, lime juice, angostura bitters, egg white"
+        },
+        {
+         "name": "Pimm's Paradise",
+         "price": "75",
+         "desc": "Pimm's, gin, lime juice, strawberry, orange blossom water spray, tonic water"
+        },
+        {
+         "name": "Mexican Dance Off",
+         "price": "75",
+         "desc": "Tequila, cucumber juice, lime juice, agave syrup, cilantro, jalapeño,\ngrapefruit bitter"
+        },
+        {
+         "name": "Piña Colada",
+         "price": "75",
+         "desc": "Malibu rum, pineapple juice, coconut cream"
+        }
+       ],
+       "gapTop": 24.0
+      },
+      {
+       "title": "Rosé Wine",
+       "items": [
+        {
+         "name": "Barton & Guestier Cuvée\nSpéciale Rosé",
+         "price": "55 | 260",
+         "origin": "France"
+        },
+        {
+         "name": "Gérard Bertrand Gris Blanc,\nPays d’Oc IGP",
+         "price": "79 | 375",
+         "origin": "France"
+        },
+        {
+         "name": "Hampton Water",
+         "price": "| 475",
+         "origin": "France"
+        }
+       ],
+       "colsText": "Country | Glass | Bottle",
+       "colBreak": true
+      },
+      {
+       "title": "Red Wine",
+       "items": [
+        {
+         "name": "Da Luca Nero d'Avola",
+         "price": "50 | 270",
+         "origin": "Italy"
+        },
+        {
+         "name": "Lodez Cabernet Sauvignon",
+         "price": "55 | 290",
+         "origin": "France"
+        },
+        {
+         "name": "Gerard Bertrand Naturalys\nCabernet Sauvignon",
+         "price": "80 | 375",
+         "origin": "France"
+        },
+        {
+         "name": "Terrazas de los Andes Malbec",
+         "price": "80 | 525",
+         "origin": "Argentina"
+        },
+        {
+         "name": "Rèmole Rosso, Frescobaldi",
+         "price": "| 350",
+         "origin": "Italy"
+        },
+        {
+         "name": "Casillero del Diablo",
+         "price": "| 325",
+         "origin": "Chile"
+        }
+       ],
+       "colsText": "Country | Glass | Bottle",
+       "gapTop": 15.0
+      },
+      {
+       "title": "Lyre's Zero Alcohol Cocktails",
+       "items": [
+        {
+         "name": "Lyre's G&T",
+         "price": "45",
+         "desc": "Dry London Spirit, tonic water, grapefruit slice, rosemary sprig"
+        },
+        {
+         "name": "Sour Fizz",
+         "price": "45",
+         "desc": "Amaretti, lemon juice, sugar syrup, egg white, aromatic bitters,\ndehydrated lime"
+        },
+        {
+         "name": "Baby Old Fashioned",
+         "price": "45",
+         "desc": "American Malt, aromatic bitters, sugar cube, orange peel"
+        },
+        {
+         "name": "The Italian Job",
+         "price": "50",
+         "desc": "Italian Spritz, Wild Idol Sparkling Wine, soda water, orange slice"
+        },
+        {
+         "name": "Affogato",
+         "price": "50",
+         "desc": "Amaretti, espresso, vanilla ice-cream"
+        }
+       ],
+       "gapTop": 16.5
+      },
+      {
+       "title": "Classic Cocktails",
+       "items": [
+        {
+         "name": "Negroni",
+         "price": "65",
+         "desc": "Gin, campari, sweet vermouth"
+        },
+        {
+         "name": "Margarita / Frozen Margarita",
+         "price": "65",
+         "desc": "Tequila, triple sec, lime juice"
+        },
+        {
+         "name": "Espresso Martini",
+         "price": "65",
+         "desc": "Vodka, Kahlúa, espresso, vanilla syrup"
+        },
+        {
+         "name": "Mojito",
+         "price": "65",
+         "desc": "Rum, lime, mint, fresh lemon juice, sugar syrup"
+        },
+        {
+         "name": "Old Fashioned",
+         "price": "65",
+         "desc": "Bourbon whiskey, sugar cube, Angostura bitters"
+        },
+        {
+         "name": "Aperol Spritz",
+         "price": "65",
+         "desc": "Aperol, soda, prosecco, orange slice"
+        }
+       ],
+       "gapTop": 16.0
+      },
+      {
+       "title": "Bottled Beer",
+       "items": [
+        {
+         "name": "Heineken 0%",
+         "price": "30"
+        },
+        {
+         "name": "Heineken Bottle",
+         "price": "60"
+        },
+        {
+         "name": "Asahi Bottle",
+         "price": "65"
+        },
+        {
+         "name": "Birra Moretti",
+         "price": "65"
+        },
+        {
+         "name": "Corona",
+         "price": "65"
+        },
+        {
+         "name": "Magners",
+         "price": "65"
+        }
+       ],
+       "newPage": true
+      },
+      {
+       "title": "Draught Beer",
+       "items": [
+        {
+         "name": "Heineken",
+         "price": "40 | 60"
+        }
+       ],
+       "colsText": "Half | Pint",
+       "gapTop": 19.0
+      },
+      {
+       "title": "Liqueur",
+       "items": [
+        {
+         "name": "Sambuca Molinari",
+         "price": "60 | 1050"
+        },
+        {
+         "name": "Kahlúa",
+         "price": "60 | 1050"
+        },
+        {
+         "name": "Jägermeister",
+         "price": "60 | 1050"
+        },
+        {
+         "name": "Limoncello",
+         "price": "60 | 1050"
+        },
+        {
+         "name": "Ricard",
+         "price": "60 | 1050"
+        }
+       ],
+       "colsText": "30 ml | Bottle",
+       "gapTop": 19.0
+      },
+      {
+       "title": "Rum",
+       "items": [
+        {
+         "name": "Havana Club 3",
+         "price": "50 | 875"
+        },
+        {
+         "name": "Bacardi",
+         "price": "55 | 965"
+        },
+        {
+         "name": "Captain Morgan Spiced",
+         "price": "55 | 965"
+        },
+        {
+         "name": "Havana Club 7",
+         "price": "65 | 1139"
+        }
+       ],
+       "colsText": "30 ml | Bottle",
+       "gapTop": 19.0
+      },
+      {
+       "title": "Vodka",
+       "items": [
+        {
+         "name": "Absolut Blue",
+         "price": "50 | 875"
+        },
+        {
+         "name": "Stolichnaya",
+         "price": "55 | 965"
+        },
+        {
+         "name": "Grey Goose",
+         "price": "75 | 1500"
+        },
+        {
+         "name": "Belvedere",
+         "price": "75 | 1500"
+        }
+       ],
+       "colsText": "30 ml | Bottle",
+       "gapTop": 17.0
+      },
+      {
+       "title": "Cognac/Brandy",
+       "items": [
+        {
+         "name": "Martell VSOP",
+         "price": "80 | 1600"
+        }
+       ],
+       "colsText": "30 ml | Bottle",
+       "gapTop": 19.0
+      },
+      {
+       "title": "Gin",
+       "items": [
+        {
+         "name": "Beefeater Pink Gin",
+         "price": "55 | 875"
+        },
+        {
+         "name": "Beefeater",
+         "price": "55 | 875"
+        },
+        {
+         "name": "Bombay Sapphire",
+         "price": "55 | 969"
+        },
+        {
+         "name": "Tanqueray 10",
+         "price": "75 | 1050"
+        },
+        {
+         "name": "Beefeater 24",
+         "price": "65 | 1139"
+        },
+        {
+         "name": "Hendrick's",
+         "price": "75 | 1320"
+        },
+        {
+         "name": "Monkey 47",
+         "price": "80 | 1400"
+        }
+       ],
+       "colsText": "30 ml | Bottle",
+       "colBreak": true
+      },
+      {
+       "title": "Tequila",
+       "items": [
+        {
+         "name": "Jose Cuervo",
+         "price": "50 | 875"
+        },
+        {
+         "name": "Olmeca Tequila Blanco",
+         "price": "55 | 965"
+        },
+        {
+         "name": "Olmeca Tequila Gold",
+         "price": "55 | 965"
+        },
+        {
+         "name": "Patron Silver",
+         "price": "70 | 1225"
+        },
+        {
+         "name": "Patron Reposado",
+         "price": "75 | 1500"
+        },
+        {
+         "name": "Don Julio",
+         "price": "80 | 1600"
+        }
+       ],
+       "colsText": "30 ml | Bottle",
+       "gapTop": 15.5
+      },
+      {
+       "title": "Whiskey",
+       "items": [
+        {
+         "name": "Glenlivet 12 (Single Malt)",
+         "price": "70 | 1400"
+        },
+        {
+         "name": "Glenfiddich 12 (Single Malt)",
+         "price": "75 | 1500"
+        },
+        {
+         "name": "Johnnie Walker Red Label (Blended)",
+         "price": "50 | 875"
+        },
+        {
+         "name": "Johnnie Walker Black Label (Blended)",
+         "price": "65 | 1300"
+        },
+        {
+         "name": "Chivas 12 (Blended)",
+         "price": "60 | 1200"
+        },
+        {
+         "name": "John Jameson (Irish)",
+         "price": "55 | 965"
+        },
+        {
+         "name": "Jack Daniel's (Tennessee Bourbon)",
+         "price": "65 | 1139"
+        }
+       ],
+       "colsText": "30 ml | Bottle",
+       "gapTop": 14.5
+      },
+      {
+       "title": "Mocktails",
+       "items": [
+        {
+         "name": "Passion Fruit Mojito",
+         "price": "39",
+         "desc": "Fresh mint leaves, lime juice, passion fruit syrup, Sprite"
+        },
+        {
+         "name": "Dream Catcher",
+         "price": "39",
+         "desc": "Fresh raspberry, raspberry syrup, peach syrup, lime juice, cranberry\njuice"
+        },
+        {
+         "name": "Healthy Mary",
+         "price": "39",
+         "desc": "Guava juice, lemon juice, Worcestershire sauce, celery, black pepper, Tabasco, red chili"
+        },
+        {
+         "name": "Virgin Piña Colada",
+         "price": "39",
+         "desc": "Pineapple juice, coconut cream"
+        }
+       ],
+       "gapTop": 15.5
+      }
+     ],
+     "settings": {
+      "theme": "rio",
+      "color": "#0C3144",
+      "accent": "#BE9662",
+      "tagStyle": "paren",
+      "logoOnly": true,
+      "band": 22,
+      "currency": "",
+      "legend": true,
+      "size": "a4",
+      "columns": 2,
+      "footer_en": "For those with special dietary requirements or allergies who may wish to know more about the food ingredients used, please ask a\nteam member. All the prices are in UAE Dirhams and inclusive of 5% VAT, 7% Municipality Fee and 10% Service Charge.",
+      "footer_ar": "",
+      "showHeader": true,
+      "textSize": "xs",
+      "density": "compact"
+     }
+    },
+    {
+     "key": "buffet",
+     "name": "Buffet tags",
+     "preset": "buffet",
+     "title": "Buffet tags",
+     "sample": true,
+     "sections": [
+      {
+       "title": "HOT STATION",
+       "items": [
+        {
+         "name": "Sample dish 1",
+         "name_ar": "",
+         "qty": "1"
+        },
+        {
+         "name": "Sample dish 2",
+         "name_ar": "",
+         "qty": "1"
+        },
+        {
+         "name": "Sample dish 3",
+         "name_ar": "",
+         "qty": "1"
+        }
+       ]
+      },
+      {
+       "title": "COLD STATION",
+       "items": [
+        {
+         "name": "Sample dish 4",
+         "name_ar": "",
+         "qty": "1"
+        },
+        {
+         "name": "Sample dish 5",
+         "name_ar": "",
+         "qty": "1"
+        }
+       ]
+      },
+      {
+       "title": "DESSERTS",
+       "items": [
+        {
+         "name": "Sample dessert 1",
+         "name_ar": "",
+         "qty": "1"
+        },
+        {
+         "name": "Sample dessert 2",
+         "name_ar": "",
+         "qty": "1"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "drip",
+   "hotel": "dxbai",
+   "name": "The Drip Cafe",
+   "sub": "Coffee, bakery and light bites",
+   "menus": [
+    {
+     "key": "food",
+     "name": "Food",
+     "preset": "food",
+     "title": "FOOD",
+     "sample": true,
+     "sections": [
+      {
+       "title": "APPETIZERS",
+       "items": [
+        {
+         "name": "Sample dish name",
+         "desc": "Short description of the main ingredients and how the dish is prepared",
+         "price": "00",
+         "diet": [
+          "v"
+         ]
+        },
+        {
+         "name": "Sample dish name",
+         "desc": "Short description of the main ingredients and how the dish is prepared",
+         "price": "00",
+         "diet": [
+          "gf"
+         ]
+        },
+        {
+         "name": "Sample dish name",
+         "desc": "Short description of the main ingredients and how the dish is prepared",
+         "price": "00",
+         "diet": [
+          "sg"
+         ]
+        }
+       ]
+      },
+      {
+       "title": "MAIN COURSES",
+       "items": [
+        {
+         "name": "Sample dish name",
+         "desc": "Short description of the main ingredients and how the dish is prepared",
+         "price": "00"
+        },
+        {
+         "name": "Sample dish name",
+         "desc": "Short description of the main ingredients and how the dish is prepared",
+         "price": "00",
+         "diet": [
+          "sp"
+         ]
+        },
+        {
+         "name": "Sample dish name",
+         "desc": "Short description of the main ingredients and how the dish is prepared",
+         "price": "00",
+         "diet": [
+          "vg"
+         ]
+        }
+       ]
+      },
+      {
+       "title": "DESSERTS",
+       "items": [
+        {
+         "name": "Sample dessert name",
+         "desc": "Short description of the main ingredients",
+         "price": "00",
+         "diet": [
+          "v"
+         ]
+        },
+        {
+         "name": "Sample dessert name",
+         "desc": "Short description of the main ingredients",
+         "price": "00"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "drinks",
+     "name": "Beverages",
+     "preset": "drinks",
+     "title": "BEVERAGES",
+     "sample": true,
+     "sections": [
+      {
+       "title": "HOT BEVERAGES",
+       "items": [
+        {
+         "name": "Sample drink name",
+         "desc": "",
+         "price": "00"
+        },
+        {
+         "name": "Sample drink name",
+         "desc": "",
+         "price": "00"
+        },
+        {
+         "name": "Sample drink name",
+         "desc": "",
+         "price": "00"
+        }
+       ]
+      },
+      {
+       "title": "COLD BEVERAGES",
+       "items": [
+        {
+         "name": "Sample drink name",
+         "desc": "Optional short description",
+         "price": "00"
+        },
+        {
+         "name": "Sample drink name",
+         "desc": "",
+         "price": "00"
+        },
+        {
+         "name": "Sample drink name",
+         "desc": "",
+         "price": "00 / 00"
+        }
+       ]
+      },
+      {
+       "title": "SOFT DRINKS & WATER",
+       "items": [
+        {
+         "name": "Sample drink name",
+         "desc": "",
+         "price": "00"
+        },
+        {
+         "name": "Sample drink name",
+         "desc": "",
+         "price": "00"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "irdai",
+   "hotel": "dxbai",
+   "name": "In-Room Dining",
+   "sub": "DXBAI in-room dining",
+   "menus": [
+    {
+     "key": "food",
+     "name": "Food",
+     "preset": "food",
+     "title": "IN-ROOM DINING",
+     "sample": true,
+     "sections": [
+      {
+       "title": "APPETIZERS",
+       "items": [
+        {
+         "name": "Sample dish name",
+         "desc": "Short description of the main ingredients and how the dish is prepared",
+         "price": "00",
+         "diet": [
+          "v"
+         ]
+        },
+        {
+         "name": "Sample dish name",
+         "desc": "Short description of the main ingredients and how the dish is prepared",
+         "price": "00",
+         "diet": [
+          "gf"
+         ]
+        },
+        {
+         "name": "Sample dish name",
+         "desc": "Short description of the main ingredients and how the dish is prepared",
+         "price": "00",
+         "diet": [
+          "sg"
+         ]
+        }
+       ]
+      },
+      {
+       "title": "MAIN COURSES",
+       "items": [
+        {
+         "name": "Sample dish name",
+         "desc": "Short description of the main ingredients and how the dish is prepared",
+         "price": "00"
+        },
+        {
+         "name": "Sample dish name",
+         "desc": "Short description of the main ingredients and how the dish is prepared",
+         "price": "00",
+         "diet": [
+          "sp"
+         ]
+        },
+        {
+         "name": "Sample dish name",
+         "desc": "Short description of the main ingredients and how the dish is prepared",
+         "price": "00",
+         "diet": [
+          "vg"
+         ]
+        }
+       ]
+      },
+      {
+       "title": "DESSERTS",
+       "items": [
+        {
+         "name": "Sample dessert name",
+         "desc": "Short description of the main ingredients",
+         "price": "00",
+         "diet": [
+          "v"
+         ]
+        },
+        {
+         "name": "Sample dessert name",
+         "desc": "Short description of the main ingredients",
+         "price": "00"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "drinks",
+     "name": "Beverages",
+     "preset": "drinks",
+     "title": "BEVERAGES",
+     "sample": true,
+     "sections": [
+      {
+       "title": "HOT BEVERAGES",
+       "items": [
+        {
+         "name": "Sample drink name",
+         "desc": "",
+         "price": "00"
+        },
+        {
+         "name": "Sample drink name",
+         "desc": "",
+         "price": "00"
+        },
+        {
+         "name": "Sample drink name",
+         "desc": "",
+         "price": "00"
+        }
+       ]
+      },
+      {
+       "title": "COLD BEVERAGES",
+       "items": [
+        {
+         "name": "Sample drink name",
+         "desc": "Optional short description",
+         "price": "00"
+        },
+        {
+         "name": "Sample drink name",
+         "desc": "",
+         "price": "00"
+        },
+        {
+         "name": "Sample drink name",
+         "desc": "",
+         "price": "00 / 00"
+        }
+       ]
+      },
+      {
+       "title": "SOFT DRINKS & WATER",
+       "items": [
+        {
+         "name": "Sample drink name",
+         "desc": "",
+         "price": "00"
+        },
+        {
+         "name": "Sample drink name",
+         "desc": "",
+         "price": "00"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tc",
+   "hotel": "dxbpi",
+   "name": "Together & Co.",
+   "sub": "All-day dining and buffets",
+   "menus": [
+    {
+     "key": "food",
+     "name": "Food",
+     "preset": "food",
+     "title": "À LA CARTE",
+     "sample": true,
+     "sections": [
+      {
+       "title": "APPETIZERS",
+       "items": [
+        {
+         "name": "Sample dish name",
+         "desc": "Short description of the main ingredients and how the dish is prepared",
+         "price": "00",
+         "diet": [
+          "v"
+         ]
+        },
+        {
+         "name": "Sample dish name",
+         "desc": "Short description of the main ingredients and how the dish is prepared",
+         "price": "00",
+         "diet": [
+          "gf"
+         ]
+        },
+        {
+         "name": "Sample dish name",
+         "desc": "Short description of the main ingredients and how the dish is prepared",
+         "price": "00",
+         "diet": [
+          "sg"
+         ]
+        }
+       ]
+      },
+      {
+       "title": "MAIN COURSES",
+       "items": [
+        {
+         "name": "Sample dish name",
+         "desc": "Short description of the main ingredients and how the dish is prepared",
+         "price": "00"
+        },
+        {
+         "name": "Sample dish name",
+         "desc": "Short description of the main ingredients and how the dish is prepared",
+         "price": "00",
+         "diet": [
+          "sp"
+         ]
+        },
+        {
+         "name": "Sample dish name",
+         "desc": "Short description of the main ingredients and how the dish is prepared",
+         "price": "00",
+         "diet": [
+          "vg"
+         ]
+        }
+       ]
+      },
+      {
+       "title": "DESSERTS",
+       "items": [
+        {
+         "name": "Sample dessert name",
+         "desc": "Short description of the main ingredients",
+         "price": "00",
+         "diet": [
+          "v"
+         ]
+        },
+        {
+         "name": "Sample dessert name",
+         "desc": "Short description of the main ingredients",
+         "price": "00"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "drinks",
+     "name": "Beverages",
+     "preset": "drinks",
+     "title": "BEVERAGES",
+     "sample": true,
+     "sections": [
+      {
+       "title": "HOT BEVERAGES",
+       "items": [
+        {
+         "name": "Sample drink name",
+         "desc": "",
+         "price": "00"
+        },
+        {
+         "name": "Sample drink name",
+         "desc": "",
+         "price": "00"
+        },
+        {
+         "name": "Sample drink name",
+         "desc": "",
+         "price": "00"
+        }
+       ]
+      },
+      {
+       "title": "COLD BEVERAGES",
+       "items": [
+        {
+         "name": "Sample drink name",
+         "desc": "Optional short description",
+         "price": "00"
+        },
+        {
+         "name": "Sample drink name",
+         "desc": "",
+         "price": "00"
+        },
+        {
+         "name": "Sample drink name",
+         "desc": "",
+         "price": "00 / 00"
+        }
+       ]
+      },
+      {
+       "title": "SOFT DRINKS & WATER",
+       "items": [
+        {
+         "name": "Sample drink name",
+         "desc": "",
+         "price": "00"
+        },
+        {
+         "name": "Sample drink name",
+         "desc": "",
+         "price": "00"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "kids",
+     "name": "Kids",
+     "preset": "food",
+     "title": "KIDS MENU",
+     "sample": true,
+     "sections": [
+      {
+       "title": "LITTLE ONES",
+       "items": [
+        {
+         "name": "Sample kids dish",
+         "desc": "Short description",
+         "price": "00"
+        },
+        {
+         "name": "Sample kids dish",
+         "desc": "Short description",
+         "price": "00"
+        },
+        {
+         "name": "Sample kids dish",
+         "desc": "Short description",
+         "price": "00"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "buffet",
+     "name": "Buffet tags",
+     "preset": "buffet",
+     "title": "Buffet tags",
+     "sample": true,
+     "sections": [
+      {
+       "title": "HOT STATION",
+       "items": [
+        {
+         "name": "Sample dish 1",
+         "name_ar": "",
+         "qty": "1"
+        },
+        {
+         "name": "Sample dish 2",
+         "name_ar": "",
+         "qty": "1"
+        },
+        {
+         "name": "Sample dish 3",
+         "name_ar": "",
+         "qty": "1"
+        }
+       ]
+      },
+      {
+       "title": "COLD STATION",
+       "items": [
+        {
+         "name": "Sample dish 4",
+         "name_ar": "",
+         "qty": "1"
+        },
+        {
+         "name": "Sample dish 5",
+         "name_ar": "",
+         "qty": "1"
+        }
+       ]
+      },
+      {
+       "title": "DESSERTS",
+       "items": [
+        {
+         "name": "Sample dessert 1",
+         "name_ar": "",
+         "qty": "1"
+        },
+        {
+         "name": "Sample dessert 2",
+         "name_ar": "",
+         "qty": "1"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "irdpi",
+   "hotel": "dxbpi",
+   "name": "In-Room Dining",
+   "sub": "DXBPI in-room dining",
+   "menus": [
+    {
+     "key": "food",
+     "name": "Food",
+     "preset": "food",
+     "title": "IN-ROOM DINING",
+     "sample": true,
+     "sections": [
+      {
+       "title": "APPETIZERS",
+       "items": [
+        {
+         "name": "Sample dish name",
+         "desc": "Short description of the main ingredients and how the dish is prepared",
+         "price": "00",
+         "diet": [
+          "v"
+         ]
+        },
+        {
+         "name": "Sample dish name",
+         "desc": "Short description of the main ingredients and how the dish is prepared",
+         "price": "00",
+         "diet": [
+          "gf"
+         ]
+        },
+        {
+         "name": "Sample dish name",
+         "desc": "Short description of the main ingredients and how the dish is prepared",
+         "price": "00",
+         "diet": [
+          "sg"
+         ]
+        }
+       ]
+      },
+      {
+       "title": "MAIN COURSES",
+       "items": [
+        {
+         "name": "Sample dish name",
+         "desc": "Short description of the main ingredients and how the dish is prepared",
+         "price": "00"
+        },
+        {
+         "name": "Sample dish name",
+         "desc": "Short description of the main ingredients and how the dish is prepared",
+         "price": "00",
+         "diet": [
+          "sp"
+         ]
+        },
+        {
+         "name": "Sample dish name",
+         "desc": "Short description of the main ingredients and how the dish is prepared",
+         "price": "00",
+         "diet": [
+          "vg"
+         ]
+        }
+       ]
+      },
+      {
+       "title": "DESSERTS",
+       "items": [
+        {
+         "name": "Sample dessert name",
+         "desc": "Short description of the main ingredients",
+         "price": "00",
+         "diet": [
+          "v"
+         ]
+        },
+        {
+         "name": "Sample dessert name",
+         "desc": "Short description of the main ingredients",
+         "price": "00"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "drinks",
+     "name": "Beverages",
+     "preset": "drinks",
+     "title": "BEVERAGES",
+     "sample": true,
+     "sections": [
+      {
+       "title": "HOT BEVERAGES",
+       "items": [
+        {
+         "name": "Sample drink name",
+         "desc": "",
+         "price": "00"
+        },
+        {
+         "name": "Sample drink name",
+         "desc": "",
+         "price": "00"
+        },
+        {
+         "name": "Sample drink name",
+         "desc": "",
+         "price": "00"
+        }
+       ]
+      },
+      {
+       "title": "COLD BEVERAGES",
+       "items": [
+        {
+         "name": "Sample drink name",
+         "desc": "Optional short description",
+         "price": "00"
+        },
+        {
+         "name": "Sample drink name",
+         "desc": "",
+         "price": "00"
+        },
+        {
+         "name": "Sample drink name",
+         "desc": "",
+         "price": "00 / 00"
+        }
+       ]
+      },
+      {
+       "title": "SOFT DRINKS & WATER",
+       "items": [
+        {
+         "name": "Sample drink name",
+         "desc": "",
+         "price": "00"
+        },
+        {
+         "name": "Sample drink name",
+         "desc": "",
+         "price": "00"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
