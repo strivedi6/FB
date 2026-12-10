@@ -126,6 +126,16 @@ def links(renew=()):
 
 if __name__ == '__main__':
     args = sys.argv[1:]
+    if '--private-links' not in args:   # default: one page, the studio itself is index.html (e.g. GitHub Pages root)
+        for f in os.listdir(ROOT):
+            if f.endswith('.html') and f.startswith(('studio-', 'buffet-', 'menu-')):
+                os.remove(os.path.join(ROOT, f)); print('Removed old page', f)
+        lj = os.path.join(ROOT, 'links.json')
+        if os.path.exists(lj): os.remove(lj)
+        html = build(share_links={})
+        open(os.path.join(ROOT, 'index.html'), 'w', encoding='utf-8').write(html)
+        print(f'Studio: index.html ({len(html) / 1e6:.1f} MB)')
+        sys.exit(0)
     renew = args[args.index('--new-link') + 1:] if '--new-link' in args else []
     L = links(renew)
     keep = {'index.html', L['studio'] + '.html'} | {v + '.html' for v in L['pages'].values()}

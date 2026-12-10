@@ -94,3 +94,6 @@ navy text, gold banners and a gold footer band. The look is switched on per menu
 
 ### Pixel-matching notes (Rio)
 Rio menus are calibrated against the supplied PDFs (A3 food, A4 beverages; typically within 0.5-1 pt). Extra per-section/item options used for that: `textW` (description wrap width), `gapTop` (space above a section), `priceTop`, `after`, item `pre` (small gray line above a name), item `lgt` (light-weight name), and `\n` for manual line breaks. The beverage footer uses slight letter-spacing because the original PDF footer is set in a different typeface than the supplied Carot files.
+
+### Publishing (GitHub Pages)
+`python3 build.py` now writes a single `index.html` (the studio itself), so the site root (e.g. https://strivedi6.github.io/FB/) opens the studio directly. The old separate private-link pages are still available with `python3 build.py --private-links`.
