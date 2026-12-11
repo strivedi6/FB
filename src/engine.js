@@ -61,8 +61,10 @@ const RIO={
      head:12.6,headLh:15,headPad:6.5,headMb:8.5,secGap:21,
      name:8,nameLh:9,desc:6,descLh:7,dsMt:.5,gap:7.5,price:8,note:6,noteLh:8,noteMb:0,
      foot:8,footLs:.45,footLh:10,lab:5.4,labDy:2.5,nmW:131,org:6}};
+const TGY={};
+Object.assign(TGY,{a4:Object.assign({},RIO.a4,{parLt:0,txt:'#1E1E1E',nmW:0,head:14.4,headLh:17,headMb:8.5,secGap:11,footDy:1.5,dsMt:0,gap:8,descLh:8,noteMb:9,footLs:0,sub:7.5,band:0,labDy:1.5,ruleH:.6,logoTop:129.5,logoH:84})});
 const rioGap=(P,pv)=>(pv&&(filled(pv.desc)||filled(pv.var))?P.gap:P.gap0)+(+(pv&&pv.after)||0);
-const rioP=S=>{if(!(S&&S.theme==='rio'))return null;const P=RIO[S.size]||RIO.a4,Z=SIZES[S.size]||SIZES.a4;P.textW=(Z.w-2*P.mx-P.cg)/2-P.tw;return P;};
+const rioP=S=>{if(!(S&&(S.theme==='rio'||S.theme==='tgy')))return null;const P=S.theme==='tgy'?TGY.a4:(RIO[S.size]||RIO.a4),Z=SIZES[S.size]||SIZES.a4;P.textW=(Z.w-2*P.mx-P.cg)/2-P.tw;if(P.top0d==null)P.top0d=P.top0;P.top0=S.top0!=null&&S.top0!==''?+S.top0:P.top0d;return P;};
 const T={};
 /* ------------------------------------------------------------------ MENU (food, beverages, kids, in-room dining…) */
 T.menu={
@@ -70,7 +72,7 @@ T.menu={
  ink(m){return m.settings.color||hotelOf(m).color;},
  itemHtml(it,S,k,dn,ar,sec){
   const P=rioP(S),ns=P?P.name:10.5*k,ds=P?P.desc:8.8*k,lh=P?P.nameLh:ns*1.4,dl=P?P.descLh:ds*1.5,center=S.style==='centered';
-  if(it.type==='sub')return `<div class="hd sub${center?' c':''}" style="font-size:${9.5*k}pt;line-height:${lh}pt">${mix(it.name)}${ar&&filled(it.name_ar)?` <span class="ar rtl">${esc(it.name_ar)}</span>`:''}</div>`;
+  if(it.type==='sub')return `<div class="hd sub${center?' c':''}" style="font-size:${P?(P.sub||P.name):9.5*k}pt;line-height:${lh}pt${P?';color:var(--txt);margin:0':''}">${mix(it.name)}${ar&&filled(it.name_ar)?` <span class="ar rtl">${esc(it.name_ar)}</span>`:''}</div>`;
   const body=(P&&filled(it.pre)?`<div class="bd pre" style="font-size:${P.org}pt;line-height:9pt">${mix(it.pre)}</div>`:'')+`<div class="hd nm" style="font-size:${ns}pt;line-height:${lh}pt${it.lgt?';font-weight:300':''}">${P&&P.parLt?mix(it.name).replace(/\(([^)]*)\)/g,'<span style="font-weight:300">($1)</span>'):mix(it.name)}${tagsHtml(it,S)}</div>`+
     (ar&&filled(it.name_ar)?`<div class="ar rtl nmar${center?' c':''}" style="font-size:${ns*1.28}pt;line-height:${lh}pt">${esc(it.name_ar)}</div>`:'')+
     (filled(it.desc)?`<div class="bd ds" style="font-size:${ds}pt;line-height:${dl}pt${P?';margin-top:'+(P.dsMt||0)+'pt':''}">${mix(it.desc)}</div>`:'')+
@@ -90,9 +92,9 @@ T.menu={
  secHead(sec,S,k,dn,ar){const P=rioP(S),center=S.style==='centered',hs=P?P.head:11.5*k;
   if(sec.banner)return `<div class="ban" style="font-size:${P?P.banFs:hs*1.05}pt;line-height:${P?P.ban:hs*1.4}pt;height:${P?P.ban:hs*1.4+11*k}pt;padding:${P?0:5.5*k}pt 0">${mix(sec.title)}</div>`;
   const cd=colsOf(sec);
-  const lab=cd?`<span class="cl" style="display:grid;grid-template-columns:${(cd.origin?cdim(P).o+'pt ':'')+cd.labels.map(()=>cdim(P).w+'pt').join(' ')};column-gap:${COLG}pt;font-size:${P?P.lab:5.4*k}pt;line-height:1;letter-spacing:.06em;position:relative;top:${P?P.labDy||0:0}pt">${cd.origin?`<span style="text-align:center">${esc(cd.origin)}</span>`:''}${cd.labels.map(l=>`<span style="text-align:right">${esc(l)}</span>`).join('')}</span>`:'';
+  const lab=cd&&!sec.hideLabels?`<span class="cl" style="display:grid;grid-template-columns:${(cd.origin?cdim(P).o+'pt ':'')+cd.labels.map(()=>cdim(P).w+'pt').join(' ')};column-gap:${COLG}pt;font-size:${P?P.lab:5.4*k}pt;line-height:1;letter-spacing:.06em;position:relative;top:${P?P.labDy||0:0}pt">${cd.origin?`<span style="text-align:center">${esc(cd.origin)}</span>`:''}${cd.labels.map(l=>`<span style="text-align:right">${esc(l)}</span>`).join('')}</span>`:'';
   const t=`<span>${mix(sec.title)}</span>`+(ar&&filled(sec.title_ar)?`<span class="ar rtl" style="font-size:${hs*1.3}pt">${esc(sec.title_ar)}</span>`:'')+lab;
-  if(P)return `<div class="hd sh" style="font-size:${hs}pt;line-height:${P.headLh}pt;padding-bottom:${P.headPad}pt;border-bottom:0">${t}</div><div style="height:1pt;background:var(--gold);margin-bottom:${P.headMb}pt"></div>`+
+  if(P)return `<div class="hd sh" style="font-size:${hs}pt;line-height:${P.headLh}pt;padding-bottom:${P.headPad}pt;border-bottom:0">${t}</div><div style="height:${P.ruleH||1}pt;background:var(--gold);margin-bottom:${P.headMb+1-(P.ruleH||1)}pt"></div>`+
     (filled(sec.note)?`<div class="bd sn" style="font-size:${P.note}pt;line-height:${P.noteLh}pt;width:${P.textW}pt;margin-top:1pt;margin-bottom:${P.noteMb-1}pt">${mix(sec.note)}</div>`:'');
   return `<div class="hd sh${center?' c':''}" style="font-size:${hs}pt;line-height:${hs*1.4}pt;padding-bottom:${5*k}pt;margin-bottom:${(filled(sec.note)?3:9*dn)*k}pt">${t}</div>`+
     (filled(sec.note)?`<div class="bd sn${center?' c':''}" style="font-size:${8.6*k}pt;line-height:${12*k}pt;margin-bottom:${8*dn*k}pt">${mix(sec.note)}${ar&&filled(sec.note_ar)?` <span class="ar rtl">${esc(sec.note_ar)}</span>`:''}</div>`:'');},
@@ -131,7 +133,7 @@ T.menu={
   const mg=RP?RP.mx:Z.m+(S.border?12:0);;const ink=this.ink(m),ar=!!S.arabic,o=outletOf(m),hot=hotelOf(m);
   const cols=(S.size==='dl')?1:(+S.columns===2?2:1),cg=cols>1?(RP?RP.cg:22):0,colW=(W-2*mg-cg*(cols-1))/cols,innerW=W-2*mg;
   const dn={compact:.78,regular:1,airy:1.28}[S.density]||1;
-  const logo=logoOf(m),out=[];MEAS=S.theme?'t-'+S.theme:'';const gold=S.accent||ink,pw=inner=>pageWrap(W,H,ink,inner,S.theme?'t-'+S.theme:'',gold,RP?RP.txt:'');
+  const logo=logoOf(m),out=[];MEAS=S.theme?'t-'+S.theme+(S.theme==='tgy'?' t-rio':''):'';const gold=S.accent||ink,pw=inner=>pageWrap(W,H,ink,inner,S.theme?'t-'+S.theme+(S.theme==='tgy'?' t-rio':''):'',gold,RP?RP.txt:'');
   const brd=S.border?borderSVG(W,H,mg-16,6,.75):'';
   const title=filled(S.title)?S.title:m.name;
   const head=(big)=>{const ls=big?1.35:1;
@@ -150,7 +152,7 @@ T.menu={
   const foot=(RP?(filled(S.legendText)?`<div class="lgt" style="font-size:${RP.foot}pt;line-height:${RP.footLh}pt">${esc(S.legendText)}</div>`:''):legendHtml(m,S))+(filled(S.footer_en)?`<div class="bd ft" style="${RP?`width:${RP.footW}pt;margin:0 auto;${RP.footLs?'letter-spacing:'+RP.footLs+'pt;':''}`:''}font-size:${RP?RP.foot:7*k}pt;line-height:${RP?RP.footLh:9.6*k}pt">${txt(S.footer_en)}</div>`:'')+
     (ar&&filled(S.footer_ar)?`<div class="ar rtl ft" style="font-size:${8.6*k}pt;line-height:${11*k}pt;margin-top:${3*k}pt">${txt(S.footer_ar)}</div>`:'');
   const fh=filled(foot)?measureAll([{w:innerW,html:`<div>${foot}</div>`}])[0].h:0;
-  const bandH=RP?RP.band:(S.band?+S.band*k:0),footBottom=bandH?H-bandH-(RP?RP.bandGap:14*k):H-mg;
+  const bandH=RP?RP.band:(S.band?+S.band*k:0),footBottom=(bandH?H-bandH-(RP?RP.bandGap:14*k):H-mg)+(RP&&RP.footDy||0);
   const bottom=footBottom-fh-(fh?(RP?RP.footGap:12*k):0);
   const top0=RP?RP.top0:mg+(hdr?hdr.h+16*k:12*k),topN=RP?RP.top0:mg+24*k;
   const top=i=>(i===0?top0:topN);
@@ -188,7 +190,7 @@ T.menu={
     const best=search(true)||search(false);if(best)lp.placed=best;}
   }
   pages.forEach((p,i)=>{
-    const runHead=i===0?(RP?(logo&&!S.noLogo?A(mg,RP.logoTop,innerW,'c','',`<img class="lgo" src="${logo}" style="height:${RP.logoH}pt" alt="">`):''):hdr?A(mg,mg,innerW,'',``,head(false)):''):S.logoOnly?'':
+    const runHead=(i===0||(RP&&S.logoEvery))?(RP?(logo&&!S.noLogo?A(mg,RP.logoTop,innerW,'c','',`<img class="lgo" src="${logo}" style="height:${RP.logoH}pt" alt="">`):''):hdr?A(mg,mg,innerW,'',``,head(false)):''):S.logoOnly?'':
       A(mg,mg,innerW,'hd c rh',`font-size:${7*k}pt`,`${mix(o.name)} · ${mix(title)}`)+`<div class="rule a" style="left:${mg}pt;top:${mg+15*k}pt;width:${innerW}pt"></div>`;
     const cur=filled(S.currency)?A(mg,top(i)-12*k-(i===0?0:0),innerW,'hd r cur',`font-size:${6.6*k}pt`,esc(S.currency)):'';
     const body=p.placed.map(({b,x,y})=>`<div class="blk ${b.id?'hl':''} ${b.over?'ovf':''}" ${b.id?`data-id="${b.id}"`:''} style="left:${x}pt;top:${y.toFixed(2)}pt;width:${b.w}pt">${b.html}</div>`).join('');

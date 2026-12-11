@@ -97,3 +97,9 @@ Rio menus are calibrated against the supplied PDFs (A3 food, A4 beverages; typic
 
 ### Publishing (GitHub Pages)
 `python3 build.py` now writes a single `index.html` (the studio itself), so the site root (e.g. https://strivedi6.github.io/FB/) opens the studio directly. The old separate private-link pages are still available with `python3 build.py --private-links`.
+
+## The Gourmet Yard (TGY) — pixel matching notes
+- Outlet `gy` under DXBAI uses theme `tgy` (Space Grotesk + IvyPresto Display, ink `#1E1E1E`, pink rule `#EFC4CB`). Fonts live in `src/fonts/tgy/`, the logo in `src/assets/logos/gy.png` (extracted from the supplied beverage PDF).
+- Food = 1 A4 page (`top0:170`), Beverage = 4 A4 pages with the logo on every page (`logoEvery`, `top0`). Section spacing in the beverage menu is set per section with `gapTop`.
+- Section option `hideLabels` hides column labels (used by Grill, where the weight column has no heading).
+- Measured against the supplied PDFs: food within about 1 pt; beverage pages 1–3 within about 1 pt, page 4 about 2 pt lower. The flat gray top band on the food PDF and the exact footer glyph shapes are not replicated.

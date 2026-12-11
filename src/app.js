@@ -43,7 +43,7 @@ const FSLOTS=[['head-400','UserHead','400','normal','Heading font · Regular','o
   ['ar-400','UserAr','400','normal','Arabic font · Regular','Arabic text'],['ar-700','UserAr','700','normal','Arabic font · Bold','Arabic titles']];
 function injectUserFonts(){let css='';for(const [k,f,w,st] of FSLOTS)if(FONTS[k])css+=`@font-face{font-family:'${f}';font-weight:${w};font-style:${st};src:url(${FONTS[k]});}`;$('#userFontsCss').textContent=css;}
 injectUserFonts();
-async function fontsReady(){try{await Promise.all(['300 11pt "Readex V"','400 11pt "Readex V"','500 11pt "Readex V"','600 11pt "Readex V"','400 11pt "Spectral V"','500 11pt "Spectral V"','700 11pt "Spectral V"','italic 400 11pt "Spectral V"','300 11pt "Carot Display"','300 11pt "Carot Sans"','400 11pt "Carot Sans"','500 11pt "Carot Sans"','700 11pt "Carot Sans"'].map(f=>document.fonts.load(f,/Readex/.test(f)?'Ab بب':'Ab Ō')));
+async function fontsReady(){try{await Promise.all(['300 11pt "Readex V"','400 11pt "Readex V"','500 11pt "Readex V"','600 11pt "Readex V"','400 11pt "Spectral V"','500 11pt "Spectral V"','700 11pt "Spectral V"','italic 400 11pt "Spectral V"','300 11pt "Carot Display"','300 11pt "Carot Sans"','400 11pt "Carot Sans"','500 11pt "Carot Sans"','700 11pt "Carot Sans"','300 11pt "IvyPresto"','400 11pt "IvyPresto"','400 11pt "Space Grotesk"','500 11pt "Space Grotesk"','600 11pt "Space Grotesk"'].map(f=>document.fonts.load(f,/Readex/.test(f)?'Ab بب':'Ab Ō')));
   for(const [k,f,w,st] of FSLOTS)if(FONTS[k])await document.fonts.load(`${st} ${w} 11pt ${f}`);await document.fonts.ready;}catch(e){}}
 
 /* ---------- routing ---------- */

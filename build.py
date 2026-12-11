@@ -41,8 +41,22 @@ def carot_css():
     return css
 
 
+def tgy_css():
+    """The Gourmet Yard brand fonts (Space Grotesk + IvyPresto Display), embedded if present in src/fonts/tgy/."""
+    css = ''
+    for fn, fam, w in (('IvyPresto-300', 'IvyPresto', 300), ('IvyPresto-400', 'IvyPresto', 400),
+                       ('SpaceGrotesk-300', 'Space Grotesk', 300), ('SpaceGrotesk-400', 'Space Grotesk', 400),
+                       ('SpaceGrotesk-500', 'Space Grotesk', 500), ('SpaceGrotesk-600', 'Space Grotesk', 600),
+                       ('SpaceGrotesk-700', 'Space Grotesk', 700)):
+        f = p('fonts', 'tgy', fn + '.woff')
+        if os.path.exists(f):
+            css += (f"@font-face{{font-family:'{fam}';font-weight:{w};font-style:normal;"
+                    f"src:url(data:font/woff;base64,{b64(f)}) format('woff');}}\n")
+    return css
+
+
 def fonts_css():
-    css = carot_css()
+    css = carot_css() + tgy_css()
     # Readex Pro: headings, prices and Arabic (variable weight)
     for sub, rng in (('arabic', ARAB), ('latin', LAT), ('latin-ext', LATEXT)):
         css += ff('Readex V', font(f'readex-pro-{sub}-wght-normal.woff2'), f'font-weight:160 700;unicode-range:{rng};')

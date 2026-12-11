@@ -26,147 +26,930 @@
      "key": "food",
      "name": "Food",
      "preset": "food",
-     "title": "À LA CARTE",
-     "sample": true,
+     "title": "Food",
      "sections": [
       {
-       "title": "APPETIZERS",
+       "title": "Small Plates",
        "items": [
         {
-         "name": "Sample dish name",
-         "desc": "Short description of the main ingredients and how the dish is prepared",
-         "price": "00",
-         "diet": [
-          "v"
-         ]
+         "name": "Avocado Hummus (V) (N)",
+         "price": "48",
+         "desc": "Pine nuts, Olives, Tomato, Radish, Edamame, Parsley"
         },
         {
-         "name": "Sample dish name",
-         "desc": "Short description of the main ingredients and how the dish is prepared",
-         "price": "00",
-         "diet": [
-          "gf"
-         ]
+         "name": "Tuna Carpaccio",
+         "price": "65",
+         "desc": "Avocado, Mango, Miso Sesame Sauce and Parmesan Nori Crumbs"
         },
         {
-         "name": "Sample dish name",
-         "desc": "Short description of the main ingredients and how the dish is prepared",
-         "price": "00",
-         "diet": [
-          "sg"
-         ]
+         "name": "Goat Cheese Salad (V)",
+         "price": "49",
+         "desc": "Crispy Cheese Bon Bons, Pickled Heirloom Beets, Leafy Greens\nand Orange, Black Pepper Vinaigrette"
+        },
+        {
+         "name": "Chicken Wonton (N)",
+         "price": "44",
+         "desc": "Peanut and Soy Marinated Chicken, Coriander Sesame Salsa"
+        },
+        {
+         "name": "Wild Mushroom Soup (V)",
+         "price": "59",
+         "desc": "Foraged Wild Mushrooms, Sour Cream, Parsley, Truffle Oil"
+        },
+        {
+         "name": "Peruvian Ceviche (S)",
+         "price": "62",
+         "desc": "Prawn tails, lime juice, pico di gallo, coriander"
         }
        ]
       },
       {
-       "title": "MAIN COURSES",
+       "title": "Oven",
        "items": [
         {
-         "name": "Sample dish name",
-         "desc": "Short description of the main ingredients and how the dish is prepared",
-         "price": "00"
+         "name": "Zaatar Manakeesh",
+         "price": "28"
         },
         {
-         "name": "Sample dish name",
-         "desc": "Short description of the main ingredients and how the dish is prepared",
-         "price": "00",
-         "diet": [
-          "sp"
-         ]
+         "name": "Artichoke, Olive and Roast Peppers (V)",
+         "price": "34"
         },
         {
-         "name": "Sample dish name",
-         "desc": "Short description of the main ingredients and how the dish is prepared",
-         "price": "00",
-         "diet": [
-          "vg"
-         ]
+         "name": "Porcini Mushroom & Pecorino",
+         "price": "39"
+        },
+        {
+         "name": "Lamb Bil Ajeen, Marinated Meat and\nPomegranate Molasses",
+         "price": "42"
         }
        ]
       },
       {
-       "title": "DESSERTS",
+       "title": "Bamboo Basket",
        "items": [
         {
-         "name": "Sample dessert name",
-         "desc": "Short description of the main ingredients",
-         "price": "00",
-         "diet": [
-          "v"
-         ]
+         "name": "Wild Mushroom Shaomi (V)",
+         "price": "75",
+         "desc": "Shitake Mushrooms and Herb Dumpling"
         },
         {
-         "name": "Sample dessert name",
-         "desc": "Short description of the main ingredients",
-         "price": "00"
+         "name": "Chicken Gyoza",
+         "price": "85",
+         "desc": "Chicken and Herb Dumpling"
+        },
+        {
+         "name": "Prawn & Scallop (S)",
+         "price": "95",
+         "desc": "Prawn Tail & Scallop Dumpling"
+        }
+       ],
+       "note": "Served with Ponzu Sauce and Gochujang Chilli Sauce"
+      },
+      {
+       "title": "Wok",
+       "items": [
+        {
+         "name": "Tofu Pad Thai (N) (V)",
+         "price": "75",
+         "desc": "Mushrooms, Chestnut, Bamboo Shoot, Bok Choi, Black\nBean, Peanuts"
+        },
+        {
+         "name": "Mongolian Style Beef",
+         "price": "89",
+         "desc": "Soy, Caramel, Ginger, Garlic, Shitake Mushrooms, Green Pepper"
+        },
+        {
+         "name": "Schezuan Pepper Duck",
+         "price": "105",
+         "desc": "Orange Glaze, Green Onion, Bean Sprouts, Ginger, Chestnuts"
+        }
+       ]
+      },
+      {
+       "title": "Tandoor",
+       "items": [
+        {
+         "name": "Paneer Tikka",
+         "price": "79",
+         "desc": "Yogurt, Mango Powder, Masala, Garlic, Ginger"
+        },
+        {
+         "name": "Chicken Malai Tikka (N)",
+         "price": "89",
+         "desc": "Cayenne Pepper, Ginger, Garlic, Garam Masala"
+        },
+        {
+         "name": "Mogul Lamb Sheek Kebab",
+         "price": "92",
+         "desc": "Yogurt, Gunpowder Spice, Lemon, Ginger"
+        },
+        {
+         "name": "Jumbo Prawns (S)",
+         "price": "115",
+         "desc": "Mixed Pickle, Yogurt, Tempered Mustard and Cumin"
+        },
+        {
+         "type": "sub",
+         "name": "Tandoori Breads",
+         "after": -7
+        },
+        {
+         "name": "Butter Naan",
+         "price": "15",
+         "after": -7
+        },
+        {
+         "name": "Garlic Naan",
+         "price": "18"
+        }
+       ],
+       "colBreak": true
+      },
+      {
+       "title": "Side Dishes",
+       "items": [
+        {
+         "name": "Buttery Mashed Potatoes",
+         "price": "22",
+         "after": -4
+        },
+        {
+         "name": "Thick-Cut Fries or Sweet Potato Fries",
+         "price": "22",
+         "after": -4
+        },
+        {
+         "name": "Roasted or Steamed Vegetables",
+         "price": "22",
+         "after": -4
+        },
+        {
+         "name": "Herb Fried Rice",
+         "price": "22",
+         "after": -4
+        },
+        {
+         "name": "Mixed Salad",
+         "price": "22"
+        }
+       ]
+      },
+      {
+       "title": "Grill",
+       "items": [
+        {
+         "name": "Whole Deboned Sea Bass",
+         "price": "| 115"
+        },
+        {
+         "name": "Dajaj Mishwi Baby Chicken",
+         "price": "500g | 85"
+        },
+        {
+         "name": "Australian Wagyu Striploin",
+         "price": "300g | 155"
+        },
+        {
+         "name": "Omaha Black Angus Tenderloin",
+         "price": "260g | 169"
+        },
+        {
+         "name": "New Zealand Lamb Cutlets",
+         "price": "500g | 175"
+        },
+        {
+         "name": "The Yard Burger",
+         "price": "250g | 90",
+         "desc": "Angus Beef, Comte Cheese, Peppery Leaves, Tomato\nPickle, Truffle Aioli, Potato Bun, Hand Cut Fries"
+        }
+       ],
+       "colsText": "Weight | Price",
+       "hideLabels": true
+      },
+      {
+       "title": "Dessert",
+       "items": [
+        {
+         "name": "Chocolate & Brown Butter Cake (N)",
+         "price": "42",
+         "desc": "72% Valrohna Chocolate and Dulcey Pearls"
+        },
+        {
+         "name": "Vanilla Bean Crème Brûlée (G) (F)",
+         "price": "39",
+         "desc": "Fresh Raspberry and Mint"
+        },
+        {
+         "name": "Apple Tarte Tatin",
+         "price": "47",
+         "desc": "Vanilla bean ice cream"
+        },
+        {
+         "name": "Kunafa (N)",
+         "price": "49",
+         "desc": "Sliced Pistachios and Orange Sauce"
+        },
+        {
+         "name": "Ice Cream and Sorbet (3 Scoop Only)",
+         "price": "39",
+         "desc": "Vanilla Bean, Belgian Chocolate, Date & Nut, Strawberry,\nMango Sorbet, Raspberry Sorbet"
         }
        ]
       }
-     ]
+     ],
+     "settings": {
+      "theme": "tgy",
+      "color": "#1E1E1E",
+      "accent": "#EFC4CB",
+      "tagStyle": "paren",
+      "logoOnly": true,
+      "band": 22,
+      "currency": "",
+      "legend": false,
+      "size": "a4",
+      "columns": 2,
+      "footer_en": "For those with special dietary requirements or allergies who may wish to know more about the food ingredients used, please ask a\nteam member. All the prices are in UAE Dirhams and inclusive of 5% VAT, 7% Municipality Fee and 10% Service Charge.",
+      "footer_ar": "",
+      "showHeader": true,
+      "textSize": "xs",
+      "density": "compact",
+      "noLogo": true,
+      "top0": 172.5
+     }
     },
     {
      "key": "drinks",
      "name": "Beverages",
      "preset": "drinks",
-     "title": "BEVERAGES",
-     "sample": true,
+     "title": "Beverages",
      "sections": [
       {
-       "title": "HOT BEVERAGES",
+       "title": "Signature Cocktails",
        "items": [
         {
-         "name": "Sample drink name",
-         "desc": "",
-         "price": "00"
+         "name": "Signature Gin Tonic",
+         "price": "75",
+         "desc": "Gin, lime juice, apricot liqueur, tonic water, butterfly pea"
         },
         {
-         "name": "Sample drink name",
-         "desc": "",
-         "price": "00"
+         "name": "Senchado Fizz",
+         "price": "75",
+         "desc": "Gin, lime juice, hibiscus syrups with still bunt foamed"
         },
         {
-         "name": "Sample drink name",
-         "desc": "",
-         "price": "00"
+         "name": "Elder - One",
+         "price": "75",
+         "desc": "Butterfly pea, gin, passionfruit syrup, lime juice and\nelderflower tonic"
+        },
+        {
+         "name": "Jampin’ Jack Flash",
+         "price": "75",
+         "desc": "Rum, banana liqueur amaretto, fresh orange and pineapple"
+        },
+        {
+         "name": "Passion Bee",
+         "price": "70",
+         "desc": "Vodka, lemon juice, pineapple juice, cranberry juice, coconut\nsyrup, passionfruit puree"
         }
-       ]
+       ],
+       "newPage": true
       },
       {
-       "title": "COLD BEVERAGES",
+       "title": "Bottled Beer",
        "items": [
         {
-         "name": "Sample drink name",
-         "desc": "Optional short description",
-         "price": "00"
+         "name": "Heineken 0%",
+         "price": "30"
         },
         {
-         "name": "Sample drink name",
-         "desc": "",
-         "price": "00"
+         "name": "Heineken Bottle",
+         "price": "60"
         },
         {
-         "name": "Sample drink name",
-         "desc": "",
-         "price": "00 / 00"
+         "name": "Asahi Bottle",
+         "price": "65"
+        },
+        {
+         "name": "Birra Moretti",
+         "price": "65"
+        },
+        {
+         "name": "Corona",
+         "price": "65"
+        },
+        {
+         "name": "Magners",
+         "price": "65"
         }
-       ]
+       ],
+       "gapTop": 21.0
       },
       {
-       "title": "SOFT DRINKS & WATER",
+       "title": "Draught Beer",
        "items": [
         {
-         "name": "Sample drink name",
-         "desc": "",
-         "price": "00"
+         "name": "Heineken",
+         "price": "40 | 60"
+        }
+       ],
+       "colsText": "Half | Pint",
+       "gapTop": 21.0
+      },
+      {
+       "title": "Cognac / Brandy",
+       "items": [
+        {
+         "name": "Martell VSOP",
+         "price": "80 | 1600"
+        }
+       ],
+       "colsText": "30 ML | Bottle",
+       "gapTop": 21.0
+      },
+      {
+       "title": "Classic Cocktails",
+       "items": [
+        {
+         "name": "Negroni",
+         "price": "65",
+         "desc": "Gin, campari, sweet vermouth"
         },
         {
-         "name": "Sample drink name",
-         "desc": "",
-         "price": "00"
+         "name": "Martini",
+         "price": "65",
+         "desc": "Gin, dry vermouth, olives"
+        },
+        {
+         "name": "Espresso Martini",
+         "price": "65",
+         "desc": "Vodka, Kahlúa, espresso, vanilla syrup"
+        },
+        {
+         "name": "Mojito",
+         "price": "65",
+         "desc": "Rum, lime, mint, fresh lemon juice, sugar syrup"
+        },
+        {
+         "name": "Old Fashioned",
+         "price": "65",
+         "desc": "Bourbon whiskey, sugar cube, Angostura bitters"
         }
-       ]
+       ],
+       "colBreak": true
+      },
+      {
+       "title": "Gin",
+       "items": [
+        {
+         "name": "Beefeater Pink Gin",
+         "price": "55 | 875"
+        },
+        {
+         "name": "Beefeater",
+         "price": "55 | 875"
+        },
+        {
+         "name": "Bombay Sapphire",
+         "price": "55 | 800"
+        },
+        {
+         "name": "Tanqueray 10",
+         "price": "75 | 1050"
+        },
+        {
+         "name": "Beefeater 24",
+         "price": "65 | 1139"
+        },
+        {
+         "name": "Hendrick’s",
+         "price": "75 | 1320"
+        },
+        {
+         "name": "Monkey 47",
+         "price": "80 | 1400"
+        }
+       ],
+       "colsText": "30 ML | Bottle",
+       "gapTop": 21.0
+      },
+      {
+       "title": "Vodka",
+       "items": [
+        {
+         "name": "Absolut Blue",
+         "price": "50 | 875"
+        },
+        {
+         "name": "Stolichnaya",
+         "price": "55 | 965"
+        },
+        {
+         "name": "Grey Goose",
+         "price": "75 | 1500"
+        },
+        {
+         "name": "Belvedere",
+         "price": "75 | 1500"
+        }
+       ],
+       "colsText": "30 ML | Bottle",
+       "gapTop": 36.0
+      },
+      {
+       "title": "Tequila",
+       "items": [
+        {
+         "name": "Jose Cuervo",
+         "price": "50 | 875"
+        },
+        {
+         "name": "Olmeca Tequila Blanco",
+         "price": "55 | 965"
+        },
+        {
+         "name": "Olmeca Tequila Gold",
+         "price": "55 | 965"
+        },
+        {
+         "name": "Patron Silver",
+         "price": "70 | 1225"
+        },
+        {
+         "name": "Patron Reposado",
+         "price": "75 | 1500"
+        },
+        {
+         "name": "Don Julio",
+         "price": "80 | 1600"
+        }
+       ],
+       "colsText": "30 ML | Bottle",
+       "newPage": true
+      },
+      {
+       "title": "Rum",
+       "items": [
+        {
+         "name": "Havana Club 3",
+         "price": "50 | 875"
+        },
+        {
+         "name": "Bacardi",
+         "price": "55 | 965"
+        },
+        {
+         "name": "Captain Morgan Spiced",
+         "price": "55 | 965"
+        },
+        {
+         "name": "Havana Club 7",
+         "price": "65 | 1139"
+        }
+       ],
+       "colsText": "30 ML | Bottle",
+       "gapTop": 35.5
+      },
+      {
+       "title": "Liqueur",
+       "items": [
+        {
+         "name": "Sambuca",
+         "price": "60 | 1050"
+        },
+        {
+         "name": "Kahlúa",
+         "price": "60 | 1050"
+        },
+        {
+         "name": "Jägermeister",
+         "price": "60 | 1050"
+        },
+        {
+         "name": "Limoncello",
+         "price": "60 | 1050"
+        },
+        {
+         "name": "Ricard",
+         "price": "60 | 1050"
+        }
+       ],
+       "colsText": "30 ML | Bottle",
+       "gapTop": 36.0
+      },
+      {
+       "title": "Whiskey Single Malt",
+       "items": [
+        {
+         "name": "Glenlivet 12",
+         "price": "70 | 1400"
+        },
+        {
+         "name": "Glenfiddich 12",
+         "price": "75 | 1500"
+        }
+       ],
+       "colsText": "30 ML | Bottle",
+       "colBreak": true
+      },
+      {
+       "title": "Blended",
+       "items": [
+        {
+         "name": "Johnnie Walker Red Label",
+         "price": "50 | 875"
+        },
+        {
+         "name": "Johnnie Walker Black Label",
+         "price": "65 | 1300"
+        },
+        {
+         "name": "Chivas 12",
+         "price": "60 | 1200"
+        }
+       ],
+       "colsText": "30 ML | Bottle",
+       "gapTop": 36.0
+      },
+      {
+       "title": "Irish Whiskey",
+       "items": [
+        {
+         "name": "John Jameson",
+         "price": "55 | 965"
+        }
+       ],
+       "colsText": "30 ML | Bottle",
+       "gapTop": 36.0
+      },
+      {
+       "title": "Tennessee Bourbon Whiskey",
+       "items": [
+        {
+         "name": "Jack Daniel’s",
+         "price": "65 | 1139"
+        }
+       ],
+       "colsText": "30 ML | Bottle",
+       "gapTop": 19.0
+      },
+      {
+       "title": "White Wine",
+       "items": [
+        {
+         "name": "DB Family Selection Pinot Grigio",
+         "price": "55 | 270",
+         "origin": "Australia"
+        },
+        {
+         "name": "Lodez Sauvignon Blanc",
+         "price": "55 | 290",
+         "origin": "France"
+        },
+        {
+         "name": "Gérard Bertrand Naturalys\nChardonnay",
+         "price": "79 | 375",
+         "origin": "France"
+        },
+        {
+         "name": "Gérard Bertrand Orange\nGold Organic",
+         "price": "79 | 525",
+         "origin": "France"
+        },
+        {
+         "name": "Rèmole Bianco, Frescobaldi",
+         "price": " | 325",
+         "origin": "Italy"
+        },
+        {
+         "name": "Riesling ‘Dr L’ QbA, Dr. Loosen",
+         "price": " | 395",
+         "origin": "Germany"
+        }
+       ],
+       "colsText": "Country | Glass | Bottle",
+       "newPage": true
+      },
+      {
+       "title": "Sparkling Wine",
+       "items": [
+        {
+         "name": "Gran Ventino Brut",
+         "price": "65 | 280",
+         "origin": "Italy"
+        },
+        {
+         "name": "Rosé, Grandial",
+         "price": "55 | 310",
+         "origin": "France"
+        },
+        {
+         "name": "Zonin Prosecco",
+         "price": "75 | 380",
+         "origin": "Italy"
+        },
+        {
+         "name": "Wild Idol Sparkling White",
+         "price": "85 | 425",
+         "origin": "Germany",
+         "pre": "(Non Alcoholic)"
+        }
+       ],
+       "colsText": "Country | Glass | Bottle",
+       "gapTop": 22.5
+      },
+      {
+       "title": "Champagne",
+       "items": [
+        {
+         "name": "N.V. Louis Roederer Théophile Brut",
+         "price": "375 | 1499",
+         "origin": "France"
+        },
+        {
+         "name": "Duval Leroy Brut NV",
+         "price": "375 | 1499",
+         "origin": "France"
+        },
+        {
+         "name": "Laurent-Perrier La Cuvée Brut NV",
+         "price": " | 1659",
+         "origin": "France"
+        },
+        {
+         "name": "Moët & Chandon Brut Impérial NV",
+         "price": " | 1659",
+         "origin": "France"
+        },
+        {
+         "name": "Veuve Clicquot Yellow Label",
+         "price": " | 1700",
+         "origin": "France"
+        }
+       ],
+       "colsText": "Country | Glass | Bottle",
+       "gapTop": 20.5
+      },
+      {
+       "title": "Red Wine",
+       "items": [
+        {
+         "name": "Da Luca Nero d’Avola",
+         "price": "50 | 270",
+         "origin": "Italy"
+        },
+        {
+         "name": "Lodez Cabernet Sauvignon",
+         "price": "55 | 290",
+         "origin": "France"
+        },
+        {
+         "name": "Gerard Bertrand Naturalys\nCabernet Sauvignon",
+         "price": "80 | 375",
+         "origin": "France"
+        },
+        {
+         "name": "Terrazas de los Andes Malbec",
+         "price": "80 | 525",
+         "origin": "Argentina"
+        },
+        {
+         "name": "Rèmole Rosso, Frescobaldi",
+         "price": " | 350",
+         "origin": "Italy"
+        },
+        {
+         "name": "Casillero del Diablo",
+         "price": " | 325",
+         "origin": "Chile"
+        }
+       ],
+       "colsText": "Country | Glass | Bottle",
+       "colBreak": true
+      },
+      {
+       "title": "Rosé",
+       "items": [
+        {
+         "name": "Barton & Guestier Cuvée\nSpéciale Rosé",
+         "price": "55 | 260",
+         "origin": "France"
+        },
+        {
+         "name": "Gérard Bertrand Gris Blanc,\nPays d’Oc IGP",
+         "price": "79 | 375",
+         "origin": "France"
+        }
+       ],
+       "colsText": "Country | Glass | Bottle",
+       "gapTop": 31.5
+      },
+      {
+       "title": "Water",
+       "items": [
+        {
+         "name": "Local still water – Al Ain",
+         "price": "15 | 22"
+        },
+        {
+         "name": "Local sparkling water - Al Ain",
+         "price": "17 | 25"
+        },
+        {
+         "name": "Acqua Panna",
+         "price": "18 | 30"
+        },
+        {
+         "name": "San Pellegrino",
+         "price": "21 | 32"
+        }
+       ],
+       "colsText": "Small | Large",
+       "newPage": true
+      },
+      {
+       "title": "Iced Tea",
+       "items": [
+        {
+         "name": "Wild Hibiscus",
+         "price": "30"
+        },
+        {
+         "name": "Lemongrass",
+         "price": "30"
+        },
+        {
+         "name": "Peach and Basil",
+         "price": "26"
+        },
+        {
+         "name": "Passion Fruit",
+         "price": "26"
+        },
+        {
+         "name": "Strawberry",
+         "price": "26"
+        },
+        {
+         "name": "Lemon Mint",
+         "price": "26"
+        }
+       ],
+       "gapTop": 21.0
+      },
+      {
+       "title": "Coffee",
+       "items": [
+        {
+         "name": "Espresso",
+         "price": "15"
+        },
+        {
+         "name": "Double Espresso",
+         "price": "19"
+        },
+        {
+         "name": "Americano",
+         "price": "19"
+        },
+        {
+         "name": "Turkish Coffee",
+         "price": "18"
+        },
+        {
+         "name": "Cappuccino",
+         "price": "21"
+        },
+        {
+         "name": "Café Latte",
+         "price": "21"
+        }
+       ],
+       "gapTop": 21.0
+      },
+      {
+       "title": "Soft Drinks",
+       "items": [
+        {
+         "name": "Coca-Cola",
+         "price": "18"
+        },
+        {
+         "name": "Coca-Cola Light",
+         "price": "18"
+        },
+        {
+         "name": "Coca-Cola Zero",
+         "price": "18"
+        },
+        {
+         "name": "Sprite",
+         "price": "18"
+        },
+        {
+         "name": "Fanta",
+         "price": "18"
+        },
+        {
+         "name": "Ginger Ale",
+         "price": "18"
+        },
+        {
+         "name": "Red Bull Sugar Free",
+         "price": "40"
+        },
+        {
+         "name": "Red Bull",
+         "price": "40"
+        }
+       ],
+       "colBreak": true
+      },
+      {
+       "title": "Tea & infusion",
+       "items": [
+        {
+         "name": "Black Tea (English Breakfast, Earl Grey, Darjeeling)",
+         "price": "18"
+        },
+        {
+         "name": "Green Tea",
+         "price": "18"
+        },
+        {
+         "name": "Chamomile",
+         "price": "18"
+        },
+        {
+         "name": "Mint Green Tea",
+         "price": "18"
+        }
+       ],
+       "gapTop": 10.5
+      },
+      {
+       "title": "Fresh Fruit Juice",
+       "items": [
+        {
+         "name": "Apple",
+         "price": "26"
+        },
+        {
+         "name": "Pineapple",
+         "price": "28"
+        },
+        {
+         "name": "Orange",
+         "price": "28"
+        },
+        {
+         "name": "Watermelon",
+         "price": "28"
+        }
+       ],
+       "gapTop": 13.5
+      },
+      {
+       "title": "Mocktails",
+       "items": [
+        {
+         "name": "Virgin Blackberry Paloma",
+         "price": "39",
+         "desc": "Blackberry, agave syrup, lime juice, orange juice, vanilla\nsyrup grapefruit juice, soda"
+        },
+        {
+         "name": "Watermelon Refresher",
+         "price": "39",
+         "desc": "Watermelon juice, sugar syrup, fresh lime, mint, soda"
+        },
+        {
+         "name": "Peach Bellini",
+         "price": "39",
+         "desc": "Fresh peach, ginger ale, blueberry, raspberry, strawberry"
+        }
+       ],
+       "gapTop": 9.0
       }
-     ]
+     ],
+     "settings": {
+      "theme": "tgy",
+      "color": "#1E1E1E",
+      "accent": "#EFC4CB",
+      "tagStyle": "paren",
+      "logoOnly": true,
+      "band": 22,
+      "currency": "",
+      "legend": false,
+      "size": "a4",
+      "columns": 2,
+      "footer_en": "For those with special dietary requirements or allergies who may wish to know more about the food ingredients used, please ask a\nteam member. All the prices are in UAE Dirhams and inclusive of 5% VAT, 7% Municipality Fee and 10% Service Charge.",
+      "footer_ar": "",
+      "showHeader": true,
+      "textSize": "xs",
+      "density": "compact",
+      "noLogo": false,
+      "top0": 258.8,
+      "logoEvery": true
+     }
     },
     {
      "key": "kids",
