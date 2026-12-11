@@ -39,6 +39,7 @@ const SIZES={a3:{w:841.89,h:1190.55,m:56,s:1.12,label:'A3 · 297 × 420 mm'},a4:
 const dimsOf=m=>T[m.template].dims(m);
 /* price columns of a section: 'Country | Glass | Bottle' (3 parts) or 'Small | Large' (2 parts); prices in an item are 'glass | bottle' */
 function colsOf(sec){const t=String(sec&&sec.colsText||'').trim();if(!t)return null;const p=t.split('|').map(s=>s.trim());
+  if(p.length===2&&/^country$/i.test(p[0]))return {origin:p[0],labels:[p[1]]};
   if(p.length>=3)return {origin:p[0]||'',labels:p.slice(1,3)};return {origin:'',labels:p.slice(0,2)};}
 const COLW=30,ORGW=46,COLG=6;
 const cdim=P=>P?{w:34,o:P.oW||24}:{w:COLW,o:ORGW};
