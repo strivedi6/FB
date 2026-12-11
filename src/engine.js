@@ -41,7 +41,7 @@ const dimsOf=m=>T[m.template].dims(m);
 function colsOf(sec){const t=String(sec&&sec.colsText||'').trim();if(!t)return null;const p=t.split('|').map(s=>s.trim());
   if(p.length>=3)return {origin:p[0]||'',labels:p.slice(1,3)};return {origin:'',labels:p.slice(0,2)};}
 const COLW=30,ORGW=46,COLG=6;
-const cdim=P=>P?{w:34,o:24}:{w:COLW,o:ORGW};
+const cdim=P=>P?{w:34,o:P.oW||24}:{w:COLW,o:ORGW};
 const colTpl=(c,P)=>{const D=cdim(P);return `minmax(0,1fr) ${c.origin?D.o+'pt ':''}${c.labels.map(()=>D.w+'pt').join(' ')}`;};
 function variantsHtml(it,ds,dl,P){const L=String(it.var||'').split('\n').map(s=>s.trim()).filter(Boolean);if(!L.length)return '';
   if(P){const R=L.map(l=>l.split('|').map(x=>x.trim()));
@@ -62,9 +62,9 @@ const RIO={
      name:8,nameLh:9,desc:6,descLh:7,dsMt:.5,gap:7.5,price:8,note:6,noteLh:8,noteMb:0,
      foot:8,footLs:.45,footLh:10,lab:5.4,labDy:2.5,nmW:131,org:6}};
 const TGY={};
-Object.assign(TGY,{a4:Object.assign({},RIO.a4,{parLt:0,txt:'#1E1E1E',nmW:0,head:14.4,headLh:17,headMb:8.5,secGap:11,footDy:1.5,dsMt:0,gap:8,descLh:8,noteMb:9,footLs:0,sub:7.5,band:0,labDy:1.5,ruleH:.6,logoTop:129.5,logoH:84})});
+Object.assign(TGY,{a4:Object.assign({},RIO.a4,{parLt:0,txt:'#1E1E1E',nmW:0,head:14.4,headLh:17,headMb:8.5,secGap:11,footDy:1.5,dsMt:0,gap:8,descLh:8,noteMb:9,footLs:0,sub:7.5,band:0,labDy:1.5,oW:16,ruleH:.6,logoTop:129.5,logoH:84})});
 const rioGap=(P,pv)=>(pv&&(filled(pv.desc)||filled(pv.var))?P.gap:P.gap0)+(+(pv&&pv.after)||0);
-const rioP=S=>{if(!(S&&(S.theme==='rio'||S.theme==='tgy')))return null;const P=S.theme==='tgy'?TGY.a4:(RIO[S.size]||RIO.a4),Z=SIZES[S.size]||SIZES.a4;P.textW=(Z.w-2*P.mx-P.cg)/2-P.tw;if(P.top0d==null)P.top0d=P.top0;P.top0=S.top0!=null&&S.top0!==''?+S.top0:P.top0d;return P;};
+const rioP=S=>{if(!(S&&(S.theme==='rio'||S.theme==='tgy')))return null;const P=S.theme==='tgy'?Object.assign({},TGY.a4,S.nameLh!=null&&S.nameLh!==''?{nameLh:+S.nameLh}:{},S.gap0!=null&&S.gap0!==''?{gap0:+S.gap0}:{}):(RIO[S.size]||RIO.a4),Z=SIZES[S.size]||SIZES.a4;P.textW=(Z.w-2*P.mx-P.cg)/2-P.tw;if(P.top0d==null)P.top0d=P.top0;P.top0=S.top0!=null&&S.top0!==''?+S.top0:P.top0d;return P;};
 const T={};
 /* ------------------------------------------------------------------ MENU (food, beverages, kids, in-room dining…) */
 T.menu={

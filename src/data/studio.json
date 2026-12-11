@@ -342,7 +342,7 @@
          "price": "65"
         }
        ],
-       "gapTop": 21.0
+       "gapTop": 20.5
       },
       {
        "title": "Draught Beer",
@@ -353,7 +353,7 @@
         }
        ],
        "colsText": "Half | Pint",
-       "gapTop": 21.0
+       "gapTop": 21.5
       },
       {
        "title": "Cognac / Brandy",
@@ -430,7 +430,7 @@
         }
        ],
        "colsText": "30 ML | Bottle",
-       "gapTop": 21.0
+       "gapTop": 20.5
       },
       {
        "title": "Vodka",
@@ -453,7 +453,7 @@
         }
        ],
        "colsText": "30 ML | Bottle",
-       "gapTop": 36.0
+       "gapTop": 36.5
       },
       {
        "title": "Tequila",
@@ -507,7 +507,7 @@
         }
        ],
        "colsText": "30 ML | Bottle",
-       "gapTop": 35.5
+       "gapTop": 36.0
       },
       {
        "title": "Liqueur",
@@ -534,7 +534,7 @@
         }
        ],
        "colsText": "30 ML | Bottle",
-       "gapTop": 36.0
+       "gapTop": 35.5
       },
       {
        "title": "Whiskey Single Malt",
@@ -579,7 +579,7 @@
         }
        ],
        "colsText": "30 ML | Bottle",
-       "gapTop": 36.0
+       "gapTop": 35.5
       },
       {
        "title": "Tennessee Bourbon Whiskey",
@@ -590,7 +590,7 @@
         }
        ],
        "colsText": "30 ML | Bottle",
-       "gapTop": 19.0
+       "gapTop": 36.0
       },
       {
        "title": "White Wine",
@@ -608,12 +608,14 @@
         {
          "name": "Gérard Bertrand Naturalys\nChardonnay",
          "price": "79 | 375",
-         "origin": "France"
+         "origin": "France",
+         "after": 1
         },
         {
          "name": "Gérard Bertrand Orange\nGold Organic",
          "price": "79 | 525",
-         "origin": "France"
+         "origin": "France",
+         "after": 1
         },
         {
          "name": "Rèmole Bianco, Frescobaldi",
@@ -655,7 +657,7 @@
         }
        ],
        "colsText": "Country | Glass | Bottle",
-       "gapTop": 22.5
+       "gapTop": 21.0
       },
       {
        "title": "Champagne",
@@ -687,7 +689,7 @@
         }
        ],
        "colsText": "Country | Glass | Bottle",
-       "gapTop": 20.5
+       "gapTop": 20.0
       },
       {
        "title": "Red Wine",
@@ -705,7 +707,8 @@
         {
          "name": "Gerard Bertrand Naturalys\nCabernet Sauvignon",
          "price": "80 | 375",
-         "origin": "France"
+         "origin": "France",
+         "after": 1
         },
         {
          "name": "Terrazas de los Andes Malbec",
@@ -732,16 +735,18 @@
         {
          "name": "Barton & Guestier Cuvée\nSpéciale Rosé",
          "price": "55 | 260",
-         "origin": "France"
+         "origin": "France",
+         "after": 1
         },
         {
          "name": "Gérard Bertrand Gris Blanc,\nPays d’Oc IGP",
          "price": "79 | 375",
-         "origin": "France"
+         "origin": "France",
+         "after": 1
         }
        ],
        "colsText": "Country | Glass | Bottle",
-       "gapTop": 31.5
+       "gapTop": 31.0
       },
       {
        "title": "Water",
@@ -824,7 +829,7 @@
          "price": "21"
         }
        ],
-       "gapTop": 21.0
+       "gapTop": 20.5
       },
       {
        "title": "Soft Drinks",
@@ -884,7 +889,7 @@
          "price": "18"
         }
        ],
-       "gapTop": 10.5
+       "gapTop": 11.0
       },
       {
        "title": "Fresh Fruit Juice",
@@ -906,7 +911,7 @@
          "price": "28"
         }
        ],
-       "gapTop": 13.5
+       "gapTop": 13.0
       },
       {
        "title": "Mocktails",
@@ -948,7 +953,9 @@
       "density": "compact",
       "noLogo": false,
       "top0": 258.8,
-      "logoEvery": true
+      "logoEvery": true,
+      "nameLh": 9,
+      "gap0": 8
      }
     },
     {
