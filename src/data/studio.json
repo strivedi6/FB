@@ -961,35 +961,6 @@
      "contentVersion": "2026-12-11a"
     },
     {
-     "key": "kids",
-     "name": "Kids",
-     "preset": "food",
-     "title": "KIDS MENU",
-     "sample": true,
-     "sections": [
-      {
-       "title": "LITTLE ONES",
-       "items": [
-        {
-         "name": "Sample kids dish",
-         "desc": "Short description",
-         "price": "00"
-        },
-        {
-         "name": "Sample kids dish",
-         "desc": "Short description",
-         "price": "00"
-        },
-        {
-         "name": "Sample kids dish",
-         "desc": "Short description",
-         "price": "00"
-        }
-       ]
-      }
-     ]
-    },
-    {
      "key": "buffet",
      "name": "Buffet tags",
      "preset": "buffet",
@@ -1001,13 +972,20 @@
        "items": [
         {
          "name": "Sample dish 1",
-         "name_ar": "",
-         "qty": "1"
+         "name_ar": "اسم الطبق",
+         "qty": "1",
+         "all": [
+          "milk",
+          "nuts"
+         ]
         },
         {
          "name": "Sample dish 2",
-         "name_ar": "",
-         "qty": "1"
+         "name_ar": "اسم الطبق",
+         "qty": "1",
+         "all": [
+          "gluten"
+         ]
         },
         {
          "name": "Sample dish 3",
@@ -1046,7 +1024,18 @@
         }
        ]
       }
-     ]
+     ],
+     "settings": {
+      "cardStyle": "tgy",
+      "cardSize": "80x55",
+      "color": "#2E888D",
+      "frame": false,
+      "marks": true,
+      "arabic": true,
+      "allergens": true,
+      "tags": false
+     },
+     "contentVersion": "2026-12-11b"
     }
    ]
   },

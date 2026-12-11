@@ -2,13 +2,13 @@
    Cards printed on A4 sheets with cut marks (as many as fit), or one card per page for a card printer.
    Each card: dish name (English, optional Arabic), dietary markers, allergens. */
 const MM=72/25.4;
-const BT_SIZES={'85x55':{w:85,h:55,label:'85 × 55 mm · table / buffet card'},'99x68':{w:99,h:68,label:'99 × 68 mm · large buffet card'},
+const BT_SIZES={'80x55':{w:80,h:55,land:true,label:'80 × 55 mm · 9 per A4 (Gourmet Yard)'},'85x55':{w:85,h:55,label:'85 × 55 mm · table / buffet card'},'99x68':{w:99,h:68,label:'99 × 68 mm · large buffet card'},
   '100x140':{w:100,h:140,label:'100 × 140 mm · tall tent card'}};
 const BT_FIT={};
 function btGeom(S){const Z=BT_SIZES[S.cardSize]||BT_SIZES['85x55'],w=Z.w*MM,h=Z.h*MM,s=w/(85*MM);
   const pad=5*MM; /* keep clear of the printer's non-printable edge */
   const opts=[[297,210],[210,297]].map(([pw,ph])=>{const c=Math.floor((pw*MM-2*pad)/w+1e-6),r=Math.floor((ph*MM-2*pad)/h+1e-6);return {pw:pw*MM,ph:ph*MM,cols:c,rows:r,n:c*r};});
-  const best=opts.reduce((a,b)=>b.n>a.n?b:a);
+  const best=Z.land?opts[0]:opts.reduce((a,b)=>b.n>a.n?b:a);
   return {w,h,s,sheet:best,label:Z.label,inset:2.6*MM,radius:Math.min(w,h)*.085,padX:Math.max(10,w*.05)};}
 /* shrink-to-fit: largest size (≤ start) at which the text fits in maxLines lines */
 function btMeasureBox(){let m=document.getElementById('btMeasure');
@@ -21,7 +21,25 @@ function btFit(text,cls,start,min,lhRatio,maxW,maxLines,extra){
   for(;pt>min;pt-=.5){el.style.fontSize=pt+'pt';el.style.lineHeight=(pt*lhRatio)+'pt';
     if(el.getBoundingClientRect().height<=pt*lhRatio*maxLines*PX+1)break;}
   return BT_FIT[key]={pt,lh:pt*lhRatio};}
-function btTag(it,S,G,m){const w=G.w-2*G.inset-2*G.padX,tall=G.h>G.w*1.2;
+/* The Gourmet Yard tag: solid colour card, Arabic (Janna) over English (Schibsted), allergens under a hairline */
+function btTagTgy(it,S,G,m,pos){const MMp=MM,pad=5*MMp,maxW=G.w-2*pad,g=(.26/2)*MMp,p=pos||{col:1,row:1,cols:3,rows:3};
+  const bg=S.color||'#2E888D',fg=S.tagFg||'#FFFFFF';
+  const en0=filled(it.name)?(S.upper?it.name.toUpperCase():it.name):'';
+  const alList=(it.all||[]).filter(k=>ALLD[k]).map(k=>ALLD[k][1]).join('  ·  ');
+  const hasAl=S.allergens!==false&&alList!=='';
+  const A=filled(it.name_ar)&&S.arabic!==false?btFit(it.name_ar,'bt-ar',17,10,1.35,maxW,2,'direction:rtl;'):null;
+  const E=en0?btFit(en0,'bt-en',13,8,1.25,maxW,2):null;
+  const L=p.col>0?g:0,T=p.row>0?g:0,R=G.w-(p.col<p.cols-1?g:0),B=G.h-(p.row<p.rows-1?g:0);
+  const top=3*MMp,bot=(hasAl?44:52)*MMp,div=A&&E?2.8*MMp:0;
+  const fs=hasAl?btFit(alList,'bt-en',7,5,1.2,maxW,1):null;
+  return `<div class="a" style="left:${L}pt;top:${T}pt;width:${R-L}pt;height:${B-T}pt;background:${bg}"></div>`+
+   `<div class="a" style="left:${pad}pt;top:${top}pt;width:${maxW}pt;height:${bot-top}pt;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;color:${fg}">`+
+   (A?`<div class="bt-ar" style="font-size:${A.pt}pt;line-height:${A.lh}pt;width:100%">${esc(it.name_ar)}</div>`:'')+
+   (div?`<div style="width:${18*MMp}pt;height:${.25*MMp}pt;background:${fg};opacity:.55;margin:${div}pt 0"></div>`:'')+
+   (E?`<div class="bt-en" style="font-size:${E.pt}pt;line-height:${E.lh}pt;width:100%">${esc(en0)}</div>`:'')+`</div>`+
+   (hasAl?`<div class="a" style="left:${pad}pt;top:${45.5*MMp}pt;width:${maxW}pt;height:${.2*MMp}pt;background:${fg};opacity:.35"></div>`+
+    `<div class="a bt-en" style="left:${pad}pt;top:${46.6*MMp}pt;width:${maxW}pt;font-size:${fs.pt}pt;line-height:${6*MMp}pt;text-align:center;color:${fg};white-space:nowrap">${esc(alList)}</div>`:'');}
+function btTag(it,S,G,m,pos){if(S.cardStyle==='tgy')return btTagTgy(it,S,G,m,pos);const w=G.w-2*G.inset-2*G.padX,tall=G.h>G.w*1.2;
   const alText=S.allergens&&(it.all||[]).length?'Contains: '+allergenText(it):'';
   const diet=S.tags!==false?(it.diet||[]).filter(k=>DIETD[k]):[];
   const small=G.s<1.05,lines=tall?4:2,ar=!!S.arabic&&filled(it.name_ar);
@@ -45,7 +63,7 @@ T.buffetTags={
  dims(m){const G=btGeom(m.settings);return m.settings.layout==='single'?{w:G.w,h:G.h,label:G.label+' · one card per page'}:{w:G.sheet.pw,h:G.sheet.ph,label:`${G.label} · ${G.sheet.n} per A4`};},
  ink(m){return m.settings.color||hotelOf(m).color;},
  render(m){const S=m.settings,G=btGeom(S),C=this.ink(m),list=btList(m),out=[];
-  const tagDiv=(x,y,t)=>`<div class="blk hl" data-id="${t.it.id}" style="left:${x}pt;top:${y}pt;width:${G.w}pt;height:${G.h}pt">${btTag(t.it,S,G,m)}</div>`;
+  const tagDiv=(x,y,t,pos)=>`<div class="blk hl" data-id="${t.it.id}" style="left:${x}pt;top:${y}pt;width:${G.w}pt;height:${G.h}pt">${btTag(t.it,S,G,m,pos)}</div>`;
   const sz=dimsOf(m);
   if(!list.length)return [{label:'No tags yet',html:pageWrap(sz.w,sz.h,C,`<div class="a hd c" style="left:0;top:45%;width:100%;font-size:14pt;opacity:.5">Add dishes on the left</div>`)}];
   if(S.layout==='single')return list.map(t=>({label:(t.it.name||t.it.name_ar)+(t.sec.title?' · '+t.sec.title:''),html:pageWrap(G.w,G.h,C,tagDiv(0,0,t))}));
@@ -59,7 +77,7 @@ T.buffetTags={
   const markSvg=marks?`<svg class="a" style="left:0;top:0" width="${W}pt" height="${H}pt" viewBox="0 0 ${W} ${H}"><path d="${marks}" stroke="#000" stroke-width=".25" fill="none"/></svg>`:'';
   sheets.forEach((sh,si)=>{const secs=[...new Set(sh.map(t=>t.sec.title).filter(Boolean))];
     out.push({label:`Sheet ${si+1} · ${sh.length} card${sh.length>1?'s':''}${secs.length?' · '+secs.join(', '):''}`,
-      html:pageWrap(W,H,C,markSvg+sh.map((t,k)=>tagDiv(MX+(k%cols)*G.w,MY+Math.floor(k/cols)*G.h,t)).join(''))});});
+      html:pageWrap(W,H,C,markSvg+sh.map((t,k)=>tagDiv(MX+(k%cols)*G.w,MY+Math.floor(k/cols)*G.h,t,{col:k%cols,row:Math.floor(k/cols),cols,rows})).join(''))});});
   return out;}
 };
 

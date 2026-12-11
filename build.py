@@ -55,8 +55,19 @@ def tgy_css():
     return css
 
 
+def tag_css():
+    """Buffet-tag fonts for The Gourmet Yard (Janna LT Arabic + Schibsted Grotesk), embedded if present in src/fonts/tag/."""
+    css = ''
+    for fn, fam in (('Janna', 'Janna'), ('Schibsted', 'Schibsted')):
+        f = p('fonts', 'tag', fn + '.woff')
+        if os.path.exists(f):
+            css += (f"@font-face{{font-family:'{fam}';font-weight:400;font-style:normal;"
+                    f"src:url(data:font/woff;base64,{b64(f)}) format('woff');}}\n")
+    return css
+
+
 def fonts_css():
-    css = carot_css() + tgy_css()
+    css = carot_css() + tgy_css() + tag_css()
     # Readex Pro: headings, prices and Arabic (variable weight)
     for sub, rng in (('arabic', ARAB), ('latin', LAT), ('latin-ext', LATEXT)):
         css += ff('Readex V', font(f'readex-pro-{sub}-wght-normal.woff2'), f'font-weight:160 700;unicode-range:{rng};')
