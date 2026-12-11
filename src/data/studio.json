@@ -275,7 +275,8 @@
       "density": "compact",
       "noLogo": true,
       "top0": 172.5
-     }
+     },
+     "contentVersion": "2026-12-11a"
     },
     {
      "key": "drinks",
@@ -956,7 +957,8 @@
       "logoEvery": true,
       "nameLh": 9,
       "gap0": 8
-     }
+     },
+     "contentVersion": "2026-12-11a"
     },
     {
      "key": "kids",
@@ -1395,7 +1397,8 @@
       "textSize": "xs",
       "density": "compact",
       "noLogo": true
-     }
+     },
+     "contentVersion": "2026-12-11a"
     },
     {
      "key": "drinks",
@@ -2188,7 +2191,8 @@
       "textSize": "xs",
       "density": "compact",
       "noLogo": true
-     }
+     },
+     "contentVersion": "2026-12-11a"
     },
     {
      "key": "buffet",
