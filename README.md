@@ -103,3 +103,7 @@ Rio menus are calibrated against the supplied PDFs (A3 food, A4 beverages; typic
 - Food = 1 A4 page (`top0:170`), Beverage = 4 A4 pages with the logo on every page (`logoEvery`, `top0`). Section spacing in the beverage menu is set per section with `gapTop`.
 - Section option `hideLabels` hides column labels (used by Grill, where the weight column has no heading).
 - Measured against the supplied PDFs: food within about 1 pt; beverage pages 1–3 within about 1 pt, page 4 about 2 pt lower. The flat gray top band on the food PDF and the exact footer glyph shapes are not replicated.
+
+## Together & Co. (theme `tco`)
+
+The three Together & Co. food menus (Breakfast, Food 2-column, Food 3-column) use their own layout engine (`src/tco_engine.js`) that positions every line in points on a 287 × 400 mm page, matching the supplied PDFs. Each menu's `settings.tco` holds the column x-positions, default gaps, logo, legend, footer lines and sticker position; per-item `b` / `adj` and per-section `hb` / `gap` store small deviations from the defaults. Descriptions accept `**bold**` and `{code}` inline diet icons. Icons, stickers and the "welcome" script art are vector assets in `src/assets/tco/`; fonts (Butler Bold, Montserrat, Bewise) are embedded from `src/fonts/tco/`.

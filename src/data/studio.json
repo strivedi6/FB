@@ -2476,237 +2476,1172 @@
    "id": "tc",
    "hotel": "dxbpi",
    "name": "Together & Co.",
-   "sub": "All-day dining and buffets",
+   "sub": "All-day dining",
    "menus": [
     {
-     "key": "food",
-     "name": "Food",
+     "key": "breakfast",
+     "name": "Breakfast",
      "preset": "food",
-     "title": "À LA CARTE",
-     "sample": true,
+     "title": "BREAKFAST MENU",
+     "contentVersion": "2026-12-11a",
+     "settings": {
+      "theme": "tco",
+      "size": "tco",
+      "columns": 2,
+      "color": "#161816",
+      "bg": "#EEEAE9",
+      "tco": {
+       "cols": [
+        80,
+        427
+       ],
+       "cw": 307,
+       "B": 20.0,
+       "F": 0.0,
+       "G": 72.0,
+       "hb": 17.0,
+       "sep": "all",
+       "tops": [
+        358.0
+       ],
+       "logo": {
+        "x": 303,
+        "y": 68,
+        "w": 208,
+        "h": 90
+       },
+       "script": {
+        "text": "Breakfast Menu",
+        "size": 75.6,
+        "x": 236,
+        "base": 263.17
+       },
+       "legend": [
+        {
+         "x": 80.0,
+         "k": "vg",
+         "t": "Vegetarian"
+        },
+        {
+         "x": 160.0,
+         "k": "nuts",
+         "t": "Nuts"
+        },
+        {
+         "x": 215.0,
+         "k": "egg",
+         "t": "Egg"
+        },
+        {
+         "x": 267.0,
+         "k": "sea",
+         "t": "Seafood"
+        },
+        {
+         "x": 335.0,
+         "k": "dairy",
+         "t": "Dairy"
+        }
+       ],
+       "sticker": {
+        "x": 517.4,
+        "y": 947.4
+       },
+       "footY": [
+        1074.0,
+        1083.0,
+        1092.0
+       ]
+      },
+      "tags": false,
+      "legend": false,
+      "showHeader": false,
+      "currency": "",
+      "arabic": false,
+      "cover": false,
+      "footer_en": "Consuming raw or undercooked meats, poultry, seafood, shellfish or eggs may increase your risk of foodborne illness.\nFor those with allergies or special dietary requirements who may wish to know more about the food ingredients used,\nplease ask a team member.",
+      "footer_ar": ""
+     },
      "sections": [
       {
-       "title": "APPETIZERS",
+       "title": "Continental Selection",
+       "col": 0,
        "items": [
         {
-         "name": "Sample dish name",
-         "desc": "Short description of the main ingredients and how the dish is prepared",
-         "price": "00",
+         "name": "Oatmeal Porridge",
+         "desc": "Cinnamon sugar and honey\n**Choice of milk**: Low-Fat, Full Cream, Soy, or Almond",
+         "b": 19.0
+        },
+        {
+         "name": "Yogurt Bowl",
+         "desc": "Plain or Flavored Yogurt\nVanilla | Strawberry | Mango",
          "diet": [
-          "v"
+          "d"
+         ],
+         "adj": 1.0
+        },
+        {
+         "name": "Mature Cheese Selection",
+         "desc": "Cheddar, Soft Akawi, and Brie\nServed with honey, grapes, and crackers",
+         "diet": [
+          "d"
+         ],
+         "b": 19.0
+        },
+        {
+         "name": "Charcuterie and Cheese Board",
+         "desc": "Turkey Ham, Beef Pastrami, Cheddar and Akawi Cheese\nServed with olives and crackers",
+         "diet": [
+          "d"
+         ],
+         "b": 19.0
+        },
+        {
+         "name": "Atlantic Smoked Salmon",
+         "desc": "Cold-Smoked Atlantic Salmon\nCream Cheese, Capers, Cucumber, and Lemon",
+         "diet": [
+          "s"
+         ],
+         "b": 19.0
+        },
+        {
+         "name": "Breakfast Meze",
+         "desc": "Hummus, Moutabal, Labneh, Olives, Tomato, Rocca, and Arabic Bread",
+         "diet": [
+          "vg",
+          "d"
+         ],
+         "b": 19.0
+        },
+        {
+         "name": "Classic Pancakes",
+         "desc": "Served with syrup, whipped cream, and chopped pistachios",
+         "diet": [
+          "n",
+          "d",
+          "e"
+         ],
+         "b": 19.0
+        },
+        {
+         "name": "Vanilla Waffle",
+         "desc": "Waffle wedges with chocolate sauce, banana, and fresh berries",
+         "diet": [
+          "d",
+          "e"
+         ],
+         "b": 19.0
+        },
+        {
+         "name": "Seasonal Fruit Platter",
+         "desc": "Melon, Cantaloupe, Watermelon, Pineapple, Orange and\r Fresh Berries",
+         "b": 19.0
+        }
+       ]
+      },
+      {
+       "title": "Hot Drinks Selection",
+       "col": 0,
+       "items": [
+        {
+         "name": "Espresso"
+        },
+        {
+         "name": "Americano"
+        },
+        {
+         "name": "Caffè Latte"
+        },
+        {
+         "name": "Cappuccino"
+        },
+        {
+         "name": "Turkish Coffee"
+        }
+       ]
+      },
+      {
+       "title": "Hot Breakfast Selection",
+       "col": 1,
+       "items": [
+        {
+         "name": "Eggs – Any Style",
+         "desc": "Sunny Side Up | Over Easy | Poached | Scrambled | Boiled\nServed with grilled tomato, hash brown, and sautéed mushrooms",
+         "diet": [
+          "d"
          ]
         },
         {
-         "name": "Sample dish name",
-         "desc": "Short description of the main ingredients and how the dish is prepared",
-         "price": "00",
+         "name": "Eggs Benedict",
+         "desc": "Two soft poached eggs on an English muffin with hollandaise sauce\nChoice of:\rBeef Bacon or Smoked Salmon",
          "diet": [
-          "gf"
+          "d"
          ]
         },
         {
-         "name": "Sample dish name",
-         "desc": "Short description of the main ingredients and how the dish is prepared",
-         "price": "00",
+         "name": "Cheesy Eggs Shakshuka",
+         "desc": "Poached eggs baked in spiced tomato sauce\nServed with homemade sourdough toast",
          "diet": [
+          "d"
+         ]
+        },
+        {
+         "name": "Three-Egg Omelet",
+         "desc": "Choose any three fillings:\rCheese | Tomato | Mushroom | Peppers | Herbs | Chili | Turkey Ham\n\nServed with grilled tomato and potato hash brown",
+         "diet": [
+          "d"
+         ]
+        },
+        {
+         "name": "Avocado Toast",
+         "desc": "Smashed avocado with poached eggs and hollandaise sauce\nServed on homemade sourdough toast",
+         "diet": [
+          "vg",
+          "d"
+         ]
+        },
+        {
+         "name": "Arabic Breakfast",
+         "desc": "Medium-fried eggs, foul medames, grilled halloumi, olives, tomato\nServed with Arabic flatbread",
+         "diet": [
+          "vg",
+          "d"
+         ]
+        },
+        {
+         "name": "Indian Breakfast",
+         "desc": "Channa Masala, Vegetable Samosa, Paratha\nServed with mint chutney and pickle",
+         "diet": [
+          "vg",
+          "d"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "food2",
+     "name": "Food · 2 columns",
+     "preset": "food",
+     "title": "FOOD MENU",
+     "contentVersion": "2026-12-11a",
+     "settings": {
+      "theme": "tco",
+      "size": "tco",
+      "columns": 2,
+      "color": "#161816",
+      "bg": "#CCC7B4",
+      "tco": {
+       "cols": [
+        80,
+        427
+       ],
+       "cw": 307,
+       "B": 15.0,
+       "F": 0.0,
+       "G": 47.0,
+       "hb": 7.0,
+       "sep": "between",
+       "tops": [
+        208.0
+       ],
+       "logo": {
+        "x": 303,
+        "y": 38,
+        "w": 208,
+        "h": 90
+       },
+       "legend": [
+        {
+         "x": 80.0,
+         "k": "v",
+         "t": "Vegetarian"
+        },
+        {
+         "x": 150.0,
+         "k": "vg",
+         "t": "Vegan"
+        },
+        {
+         "x": 201.0,
+         "k": "sg",
+         "t": "Signature Dish"
+        },
+        {
+         "x": 287.0,
+         "k": "nuts",
+         "t": "Nuts"
+        },
+        {
+         "x": 332.0,
+         "k": "egg",
+         "t": "Egg"
+        },
+        {
+         "x": 374.0,
+         "k": "sea",
+         "t": "Seafood"
+        },
+        {
+         "x": 432.0,
+         "k": "dairy",
+         "t": "Dairy"
+        }
+       ],
+       "art": {
+        "name": "welcome",
+        "x": 340,
+        "y": 123,
+        "w": 133.4,
+        "h": 53
+       },
+       "sticker": {
+        "x": 517.4,
+        "y": 947.4
+       },
+       "footY": [
+        1062.0,
+        1074.0,
+        1083.0,
+        1092.0
+       ]
+      },
+      "tags": false,
+      "legend": false,
+      "showHeader": false,
+      "currency": "",
+      "arabic": false,
+      "cover": false,
+      "footer_en": "Prices are in AED and are inclusive of 10% Service charge, 5% VAT and 7% Municipality fee.\nConsuming raw or undercooked meats, poultry, seafood, shellfish or eggs may increase your risk of foodborne illness.\nFor those with allergies or special dietary requirements who may wish to know more about the food ingredients used,\nplease ask a team member.",
+      "footer_ar": ""
+     },
+     "sections": [
+      {
+       "title": "Salads & Co.",
+       "col": 0,
+       "items": [
+        {
+         "name": "Tomato & Mozzarella Salad",
+         "price": "64.00",
+         "desc": "Local Tomatoes, Mozzarella Balls, Basil, Za’atar,\nBalsamic Reduction & Croutons",
+         "diet": [
+          "v",
+          "d"
+         ]
+        },
+        {
+         "name": "Chicken Caesar Salad",
+         "price": "62.00",
+         "desc": "Crispy Fried Chicken, Beef Bacon, Anchovy Dressing and Shaved Parmesan",
+         "diet": [
+          "s",
+          "d",
+          "sg"
+         ]
+        },
+        {
+         "name": "Katsu Prawn Salad",
+         "price": "69.00",
+         "desc": "Panko Prawns, Asian Greens, Cashew Nuts, Avocado, Feta & Soy Katsu Dressing",
+         "diet": [
+          "s",
+          "n",
+          "d"
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Starters & Co.",
+       "col": 0,
+       "items": [
+        {
+         "name": "Spiced Lentil and Potato Soup",
+         "price": "43.00",
+         "desc": "with Sour Cream & Chives",
+         "diet": [
+          "v",
+          "d"
+         ]
+        },
+        {
+         "name": "Prawn Kunafa",
+         "price": "76.00",
+         "desc": "King Prawns Wrapped in Kunafa Pastry with Sweet Chilli & Sriracha Mayo",
+         "diet": [
+          "s"
+         ]
+        },
+        {
+         "name": "Salmon Osaka",
+         "price": "69.00",
+         "desc": "Seared Sashimi Style Salmon, Sliced Avocado, Cucumber Sesame Salad, Prawn Crackers & Wasabi Mayo",
+         "diet": [
+          "s",
+          "e"
+         ]
+        },
+        {
+         "name": "Mezze Tasting",
+         "price": "58.00",
+         "desc": "Hummus, Tabbouleh, Moutabal, Olives, Falafel, Pickles and Matafi Sauce with warm Arabic Flatbread",
+         "diet": [
+          "v",
+          "d"
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Pasta & Co.",
+       "col": 0,
+       "items": [
+        {
+         "name": "Spaghetti Bolognaise",
+         "price": "73.00",
+         "desc": "Beef and Tomato Ragu with Fresh Basil & Parmesan Cheese",
+         "diet": [
+          "d"
+         ]
+        },
+        {
+         "name": "Emilia-Romagna Tortellini",
+         "price": "78.00",
+         "desc": "Four Cheese Tortellini with Tomato Basil Sauce, Olive Oil, Roast Italian Vegetables, Olives and Parmesan Crisp",
+         "diet": [
+          "v",
+          "d"
+         ]
+        },
+        {
+         "name": "Hand Stretched Pizza ",
+         "price": "69.00",
+         "desc": "Sourdough Pizza Base, Tomato Sauce, Mozzarella, Balsamic Roast Cherry Tomatoes, Rocca Leaves, Basil",
+         "diet": [
+          "v",
+          "d",
+          "sg"
+         ]
+        },
+        {
+         "name": "Add Your Toppings",
+         "price": "7.00 (Each)",
+         "desc": "Beef Pepperoni, Chicken Ham, Olives, Sweet Red Onion, Grilled Peppers, Jalapenos, Portobello Mushrooms, Avocado",
+         "note": true,
+         "nm8": true
+        }
+       ]
+      },
+      {
+       "title": "Sides & Co.",
+       "col": 0,
+       "gap": 49.0,
+       "items": [
+        {
+         "name": "Feta Fattoush Salad",
+         "price": "26.00",
+         "desc": "Mixed Greens, Tomato, Cucumbers, Pomegranate & Flatbread Croutons",
+         "diet": [
+          "v",
+          "d"
+         ]
+        },
+        {
+         "name": "Grilled Seasonal Vegetables ",
+         "price": "26.00",
+         "desc": "Black Pepper & Shaved Parmesan",
+         "diet": [
+          "v",
+          "d"
+         ]
+        },
+        {
+         "name": "Roast Baby Carrots",
+         "price": "26.00",
+         "desc": "with Herb Butter & Crumbled Feta",
+         "diet": [
+          "v",
+          "d"
+         ]
+        },
+        {
+         "name": "Homemade Garlic Bread",
+         "price": "28.00",
+         "desc": "Baked Garlic & Cheese Baguette",
+         "diet": [
+          "d"
+         ]
+        },
+        {
+         "name": "Fries",
+         "price": "28.00",
+         "desc": "Potato Fries or Sweet Potato Fries with Bacon Bits & Parmesan Cheese",
+         "diet": [
+          "d"
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Mains & Co.",
+       "col": 1,
+       "items": [
+        {
+         "name": "Traditional Fish & Chips",
+         "price": "89.00",
+         "desc": "Battered Linefish, Chunky Fries, Mushy Peas, Pickled Onions with\nTartare Sauce",
+         "diet": [
+          "d"
+         ]
+        },
+        {
+         "name": "Teriyaki Bowl",
+         "price": "74.00",
+         "desc": "Bok Choy, Asparagus & Portobello Mushrooms with Edamame & Cashew Nuts on Rice Noodles",
+         "diet": [
+          "vg",
+          "n"
+         ]
+        },
+        {
+         "name": "Open Club Sandwich ",
+         "price": "74.00",
+         "desc": "Crusty Sourdough Bread, Medium Fried Egg, Cheddar Cheese, Tomato,\nBeef Bacon & Fries",
+         "diet": [
+          "d",
+          "e",
+          "sg"
+         ]
+        },
+        {
+         "name": "Butter Chicken Curry",
+         "price": "89.00",
+         "desc": "Tandoori Chicken in Cashew Nut Makhani Gravy, Rice & Papadum",
+         "diet": [
+          "n",
+          "d"
+         ]
+        },
+        {
+         "name": "Salmon Za’atar",
+         "price": "119.00",
+         "desc": "Za’atar & Pistachio Butter Crust, Baby Spinach Pomegranate Salad\n& Olive Gremolata Sauce",
+         "diet": [
+          "s",
+          "d"
+         ]
+        },
+        {
+         "name": "Hyderabadi Biryani",
+         "desc": "Baked with Masala Spices, Basmati Rice, Raisins, Cashew Nuts & Fried Onion\n\nVegetable | 69.00 {v}\nChicken | 89.00\nLamb | 99.00",
+         "diet": [
+          "n",
+          "d"
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Grills & Co.",
+       "col": 1,
+       "items": [
+        {
+         "name": "Mixed Grill",
+         "price": "115.00",
+         "desc": "Lamb Kofta, Chicken Shish Tawook, Beef Shish Kebab, Grilled Vegetables, Homemade Toum Sauce & Fries",
+         "diet": [
+          "d"
+         ]
+        },
+        {
+         "name": "Angus Strip Steak 300g",
+         "price": "137.00",
+         "desc": "Café De Paris Butter, Grilled Red Onion Rocca Salad, Pepper Sauce & Fries",
+         "diet": [
+          "d"
+         ]
+        },
+        {
+         "name": "Smashed BBQ Beef Burger ",
+         "price": "87.00",
+         "desc": "Double Beef Burger, Cheddar Cheese, Onion Rings & Fries",
+         "diet": [
+          "d",
+          "sg"
+         ]
+        },
+        {
+         "name": "Lamb Cutlet",
+         "price": "142.00",
+         "desc": "Marinated in Herbs and Spices, Flame Grilled with Cashew Nut Kabsa  Rice",
+         "diet": [
+          "n",
+          "d"
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Sweets & Co.",
+       "col": 1,
+       "items": [
+        {
+         "name": "Pineapple Carpaccio",
+         "price": "37.00",
+         "desc": "Raspberries & Fresh Mint with wild Berry Sorbet",
+         "diet": [
+          "vg"
+         ]
+        },
+        {
+         "name": "Exotic Fruits ",
+         "price": "39.00",
+         "desc": "Melon, Pineapple, Grapes, Dragon Fruit, Berries"
+        },
+        {
+         "name": "Lemon Lotus Cheesecake",
+         "price": "44.00",
+         "desc": "Baked Lemon Cheesecake, Lotus Biscuit Crust",
+         "diet": [
+          "e",
+          "d"
+         ]
+        },
+        {
+         "name": "Chocolate Lava Cake",
+         "price": "45.00",
+         "desc": "Soft Centered Chocolate Cake with Caramel Ice Cream",
+         "diet": [
+          "e",
+          "d"
+         ]
+        },
+        {
+         "name": "Apple Blueberry Cobbler",
+         "price": "43.00",
+         "desc": "with Almond Vanilla Crumble & Vanilla Ice Cream",
+         "diet": [
+          "d",
+          "n"
+         ]
+        },
+        {
+         "name": "Ice Cream (3 Scoops)",
+         "price": "36.00",
+         "desc": "Vanilla, Chocolate, Strawberry, Pistachio, Caramel",
+         "diet": [
+          "e",
+          "d"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "food3",
+     "name": "Food · 3 columns",
+     "preset": "food",
+     "title": "FOOD MENU",
+     "contentVersion": "2026-12-11a",
+     "settings": {
+      "theme": "tco",
+      "size": "tco",
+      "columns": 2,
+      "color": "#161816",
+      "bg": "#CCC7B4",
+      "tco": {
+       "cols": [
+        20,
+        284,
+        548
+       ],
+       "cw": 245,
+       "B": 15.0,
+       "F": 5.0,
+       "G": 37.0,
+       "hb": 12.0,
+       "sep": "between",
+       "tops": [
+        228.0
+       ],
+       "logo": {
+        "x": 303,
+        "y": 38,
+        "w": 208,
+        "h": 90
+       },
+       "legend": [
+        {
+         "x": 20.0,
+         "k": "v",
+         "t": "Vegetarian"
+        },
+        {
+         "x": 90.0,
+         "k": "vg",
+         "t": "Vegan"
+        },
+        {
+         "x": 141.0,
+         "k": "sg",
+         "t": "Signature Dish"
+        },
+        {
+         "x": 227.0,
+         "k": "nuts",
+         "t": "Nuts"
+        },
+        {
+         "x": 272.0,
+         "k": "egg",
+         "t": "Egg"
+        },
+        {
+         "x": 314.0,
+         "k": "sea",
+         "t": "Seafood"
+        },
+        {
+         "x": 372.0,
+         "k": "dairy",
+         "t": "Dairy"
+        }
+       ],
+       "sticker": {
+        "x": 576.4,
+        "y": 947.4
+       },
+       "footY": [
+        1062.0,
+        1074.0,
+        1083.0,
+        1092.0
+       ]
+      },
+      "tags": false,
+      "legend": false,
+      "showHeader": false,
+      "currency": "",
+      "arabic": false,
+      "cover": false,
+      "footer_en": "Prices are in AED and are inclusive of 10% Service charge, 5% VAT and 7% Municipality fee.\nConsuming raw or undercooked meats, poultry, seafood, shellfish or eggs may increase your risk of foodborne illness.\nFor those with allergies or special dietary requirements who may wish to know more about the food ingredients used,\nplease ask a team member.",
+      "footer_ar": ""
+     },
+     "sections": [
+      {
+       "title": "Salads & Co.",
+       "col": 0,
+       "items": [
+        {
+         "name": "Feta Fatoush Salad",
+         "price": "59.00",
+         "desc": "Romaine, tomatoes, purple onions, pomegranate, radishes, feta, mint, croutons, and pomegranate dressing",
+         "diet": [
+          "v",
+          "d"
+         ]
+        },
+        {
+         "name": "Chicken Caesar Salad",
+         "price": "65.00",
+         "desc": "Crispy beef bacon, anchovy dressing, and shaved\nParmesan",
+         "diet": [
+          "s",
+          "d",
+          "sg"
+         ],
+         "adj": 3.0
+        },
+        {
+         "name": "Katsu Prawn Salad",
+         "price": "69.00",
+         "desc": "Panko prawns, Asian greens, cashews, avocado, feta, and soy katsu dressing",
+         "diet": [
+          "s",
+          "d",
+          "n"
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Starters & Co.",
+       "col": 0,
+       "hb": 13.0,
+       "gap": 43.0,
+       "items": [
+        {
+         "name": "Spiced Lentil and Potato Soup",
+         "price": "47.00",
+         "desc": "Served with sour cream and chives",
+         "diet": [
+          "v",
+          "d"
+         ],
+         "adj": 1.0
+        },
+        {
+         "name": "Crispy Halloumi",
+         "price": "65.00",
+         "desc": "Halloumi fingers, pomegranate sauce, sesame\nseeds, spring onions, and fresh chili",
+         "diet": [
+          "v",
+          "d"
+         ]
+        },
+        {
+         "name": "Salmon Osaka",
+         "price": "69.00",
+         "desc": "Seared sashimi-style salmon, avocado, cucumber\nsesame salad, prawn crackers, and wasabi mayo",
+         "diet": [
+          "s",
+          "e"
+         ]
+        },
+        {
+         "name": "Cold Mezze",
+         "price": "75.00",
+         "desc": "Hummus, tabbouleh, moutabal, olives, pickles,\nmatafi sauce, and Arabic flatbread",
+         "diet": [
+          "v",
+          "d",
+          "n"
+         ]
+        },
+        {
+         "name": "Hot Mezze",
+         "price": "89.00",
+         "desc": "Lamb kibbeh, cheese sambousek, spinach\nfatayer, falafel, halloumi, garlic toum, and lemon\ntahini",
+         "diet": [
+          "d"
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Burger & Co.",
+       "col": 0,
+       "gap": 42.0,
+       "items": [
+        {
+         "name": "Smashed BBQ Beef Burger",
+         "price": "89.00",
+         "desc": "Double Angus patties, cheddar, onion rings, toasted potato bun, and fries",
+         "diet": [
+          "d",
+          "e",
+          "sg"
+         ],
+         "b": 20.0
+        },
+        {
+         "name": "Korean Chicken Burger",
+         "price": "79.00",
+         "desc": "Crispy panko chicken, Korean slaw, gochujang mayo, pickled cucumber, potato bun, and fries",
+         "diet": [
+          "d",
+          "e"
+         ]
+        },
+        {
+         "name": "Open Club Sandwich",
+         "price": "84.00",
+         "desc": "Sourdough, chicken, beef bacon, fried egg, cheddar, tomatoes, and fries",
+         "diet": [
+          "d",
+          "e",
           "sg"
          ]
         }
        ]
       },
       {
-       "title": "MAIN COURSES",
+       "title": "Pizza & Co.",
+       "col": 1,
        "items": [
         {
-         "name": "Sample dish name",
-         "desc": "Short description of the main ingredients and how the dish is prepared",
-         "price": "00"
-        },
-        {
-         "name": "Sample dish name",
-         "desc": "Short description of the main ingredients and how the dish is prepared",
-         "price": "00",
+         "name": "Classic",
+         "price": "69.00",
+         "desc": "Tomato, Mozzarella and Basil",
          "diet": [
-          "sp"
+          "d"
          ]
         },
         {
-         "name": "Sample dish name",
-         "desc": "Short description of the main ingredients and how the dish is prepared",
-         "price": "00",
+         "name": "BBQ Chicken",
+         "price": "86.00",
+         "desc": "Sticky BBQ chicken, peppers, cherry\ntomatoes, and mozzarella",
          "diet": [
-          "vg"
+          "d"
+         ]
+        },
+        {
+         "name": "Woodlands",
+         "price": "82.00",
+         "desc": "Porcini mushrooms, beef pepperoni, mozzarella, and rocket leaves",
+         "diet": [
+          "d"
+         ]
+        },
+        {
+         "name": "La Med",
+         "price": "96.00",
+         "desc": "Smoked salmon, purple onions, capers, mozzarella, labneh, and Parmesan",
+         "diet": [
+          "s",
+          "d"
+         ]
+        },
+        {
+         "name": "Build Your Own",
+         "price": "69.00",
+         "desc": "Tomato, Mozzarella Base {d}",
+         "nm8": true
+        },
+        {
+         "name": "Add Your Own Toppings",
+         "price": "7.00 (Each)",
+         "desc": "Beef pepperoni, beef bacon, chicken mortadella, olives, peppers, jalapeños, mushrooms, purple onions, and\navocado",
+         "note": true,
+         "nm8": true,
+         "b": 6.0
+        }
+       ]
+      },
+      {
+       "title": "Pasta & Co.",
+       "col": 1,
+       "hb": 7.0,
+       "items": [
+        {
+         "name": "Spaghetti Bolognaise ",
+         "price": "79.00",
+         "desc": "Beef and tomato ragù with fresh basil and Parmesan",
+         "diet": [
+          "d"
+         ]
+        },
+        {
+         "name": "Tagliatelle Carbonara",
+         "price": "68.00",
+         "desc": "Crispy beef bacon, egg yolk, cream, Parmesan, and black pepper",
+         "diet": [
+          "d",
+          "e"
+         ]
+        }
+       ],
+       "gap": 47.2
+      },
+      {
+       "title": "Mains & Co.",
+       "col": 1,
+       "hb": 7.0,
+       "items": [
+        {
+         "name": "Salmon Za’atar",
+         "price": "125.00",
+         "desc": "Za’atar-pistachio crust, crushed olive and spinach\npotatoes, and pomegranate gremolata",
+         "diet": [
+          "s",
+          "n"
+         ],
+         "b": 14.0,
+         "adj": 1.0
+        },
+        {
+         "name": "Fish & Chips",
+         "price": "89.00",
+         "desc": "Battered line fish, chunky fries, mushy peas,\npickled onions, and tartar sauce",
+         "diet": [
+          "s",
+          "d"
+         ]
+        },
+        {
+         "name": "Pad Thai",
+         "price": "92.00",
+         "desc": "Stir-fried rice noodles, prawns, chicken, bean sprouts, spring onions, tamarind, peanuts, lime, and coriander",
+         "diet": [
+          "s",
+          "n"
+         ]
+        },
+        {
+         "name": "Butter Chicken Curry",
+         "price": "95.00",
+         "desc": "Tandoori chicken in cashew makhani gravy with rice and pappadum",
+         "diet": [
+          "d",
+          "n"
+         ]
+        },
+        {
+         "name": "Hyderabadi Biryani",
+         "desc": "Fragrant spiced rice, raisins, cashews, and fried onions\n\nVegetable | 69.00 {v}\nChicken | 89.00\nLamb | 99.00",
+         "diet": [
+          "n",
+          "d"
          ]
         }
        ]
       },
       {
-       "title": "DESSERTS",
+       "title": "Grills & Co.",
+       "col": 2,
        "items": [
         {
-         "name": "Sample dessert name",
-         "desc": "Short description of the main ingredients",
-         "price": "00",
+         "name": "Lamb Shank",
+         "price": "137.00",
+         "desc": "8-hour slow-braised lamb, French beans, caramelized baby onions, and mint jus"
+        },
+        {
+         "name": "Angus Strip Steak (300 g)",
+         "price": "159.00",
+         "desc": "Café de Paris butter, grilled red onion, rocca salad, and pepper sauce",
          "diet": [
-          "v"
+          "d"
          ]
         },
         {
-         "name": "Sample dessert name",
-         "desc": "Short description of the main ingredients",
-         "price": "00"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "key": "drinks",
-     "name": "Beverages",
-     "preset": "drinks",
-     "title": "BEVERAGES",
-     "sample": true,
-     "sections": [
-      {
-       "title": "HOT BEVERAGES",
-       "items": [
-        {
-         "name": "Sample drink name",
-         "desc": "",
-         "price": "00"
+         "name": "Oriental Mixed Grill",
+         "price": "135.00",
+         "desc": "Lamb kofta, chicken shish tawook, beef kebab, grilled vegetables, garlic toum, and fries",
+         "diet": [
+          "d"
+         ]
         },
         {
-         "name": "Sample drink name",
-         "desc": "",
-         "price": "00"
-        },
-        {
-         "name": "Sample drink name",
-         "desc": "",
-         "price": "00"
+         "name": "Indonesian Grilled Chicken",
+         "price": "95.00",
+         "desc": "Chargrilled Marinated Chicken Served Over Fragrant Indonesian Nasi Goreng Rice with a Soft Egg, Traditional Herbs and Sambals",
+         "diet": [
+          "e"
+         ]
         }
        ]
       },
       {
-       "title": "COLD BEVERAGES",
+       "title": "Sides & Co.",
+       "col": 2,
+       "hb": 7.0,
        "items": [
         {
-         "name": "Sample drink name",
-         "desc": "Optional short description",
-         "price": "00"
+         "name": "Greek Salad",
+         "price": "29.00",
+         "desc": "Tomato, Cucumbers, Feta Cheese, Oregano and Herb Dressing",
+         "diet": [
+          "v",
+          "d"
+         ],
+         "adj": -5.0
         },
         {
-         "name": "Sample drink name",
-         "desc": "",
-         "price": "00"
+         "name": "Grilled Seasonal Vegetables",
+         "price": "29.00",
+         "desc": "Black Pepper Butter and Shaved Parmesan",
+         "diet": [
+          "v",
+          "d"
+         ]
         },
         {
-         "name": "Sample drink name",
-         "desc": "",
-         "price": "00 / 00"
+         "name": "Baked Potato",
+         "price": "29.00",
+         "desc": "Potato Shell Filled and Baked With Creamy Cheese and Herb Mash",
+         "diet": [
+          "v",
+          "d"
+         ]
+        },
+        {
+         "name": "Homemade Garlic Bread",
+         "price": "29.00",
+         "desc": "Oven-baked garlic and cheese baguette",
+         "diet": [
+          "d"
+         ]
+        },
+        {
+         "name": "Fries",
+         "price": "29.00",
+         "desc": "Potato Fries, Sweet Potato Fries, and Parmesan Cheese",
+         "diet": [
+          "v",
+          "d"
+         ]
         }
        ]
       },
       {
-       "title": "SOFT DRINKS & WATER",
+       "title": "Sweets & Co.",
+       "col": 2,
+       "hb": 7.0,
        "items": [
         {
-         "name": "Sample drink name",
-         "desc": "",
-         "price": "00"
+         "name": "Dates & Arabian Coffee Cake",
+         "price": "42.00",
+         "desc": "Hazelnut streusel cake, toffee sauce, and coffee ice cream",
+         "diet": [
+          "d",
+          "e",
+          "n"
+         ]
         },
         {
-         "name": "Sample drink name",
-         "desc": "",
-         "price": "00"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "key": "kids",
-     "name": "Kids",
-     "preset": "food",
-     "title": "KIDS MENU",
-     "sample": true,
-     "sections": [
-      {
-       "title": "LITTLE ONES",
-       "items": [
-        {
-         "name": "Sample kids dish",
-         "desc": "Short description",
-         "price": "00"
+         "name": "Apple Blueberry Cobbler",
+         "price": "44.00",
+         "desc": "Almond and vanilla crumble with vanilla ice cream",
+         "diet": [
+          "n",
+          "d",
+          "sg"
+         ]
         },
         {
-         "name": "Sample kids dish",
-         "desc": "Short description",
-         "price": "00"
+         "name": "Caramel Custard",
+         "price": "39.00",
+         "desc": "Madagascar vanilla bean and fresh berries",
+         "diet": [
+          "d",
+          "e"
+         ]
         },
         {
-         "name": "Sample kids dish",
-         "desc": "Short description",
-         "price": "00"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "key": "buffet",
-     "name": "Buffet tags",
-     "preset": "buffet",
-     "title": "Buffet tags",
-     "sample": true,
-     "sections": [
-      {
-       "title": "HOT STATION",
-       "items": [
-        {
-         "name": "Sample dish 1",
-         "name_ar": "",
-         "qty": "1"
+         "name": "Coconut Panna Cotta",
+         "price": "36.00",
+         "desc": "Mango and passion fruit coulis with toasted coconut chips",
+         "diet": [
+          "d",
+          "e",
+          "n"
+         ]
         },
         {
-         "name": "Sample dish 2",
-         "name_ar": "",
-         "qty": "1"
+         "name": "Lemon Lotus Cheesecake",
+         "price": "45.00",
+         "desc": "Lemon curd and Lotus biscuit crust",
+         "diet": [
+          "d",
+          "e",
+          "n"
+         ]
         },
         {
-         "name": "Sample dish 3",
-         "name_ar": "",
-         "qty": "1"
-        }
-       ]
-      },
-      {
-       "title": "COLD STATION",
-       "items": [
-        {
-         "name": "Sample dish 4",
-         "name_ar": "",
-         "qty": "1"
+         "name": "Exotic Fruits",
+         "price": "39.00",
+         "desc": "Melon, Pineapple, Grapes, Dragon Fruit, and Berries"
         },
         {
-         "name": "Sample dish 5",
-         "name_ar": "",
-         "qty": "1"
-        }
-       ]
-      },
-      {
-       "title": "DESSERTS",
-       "items": [
-        {
-         "name": "Sample dessert 1",
-         "name_ar": "",
-         "qty": "1"
-        },
-        {
-         "name": "Sample dessert 2",
-         "name_ar": "",
-         "qty": "1"
+         "name": "Ice Cream (3 Scoops)",
+         "price": "37.00",
+         "desc": "Vanilla, Chocolate, Strawberry, Pistachio, and Caramel",
+         "diet": [
+          "d",
+          "e"
+         ]
         }
        ]
       }

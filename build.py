@@ -66,8 +66,35 @@ def tag_css():
     return css
 
 
+def tco_css():
+    """Together & Co. brand fonts (Butler, Montserrat, Bewise), embedded if present in src/fonts/tco/."""
+    css = ''
+    for fn, fam, w in (('Butler-Bold', 'Butler TCO', 700), ('Montserrat-400', 'Montserrat TCO', 400),
+                       ('Montserrat-500', 'Montserrat TCO', 500), ('Montserrat-600', 'Montserrat TCO', 600),
+                       ('Montserrat-700', 'Montserrat TCO', 700), ('Bewise', 'Bewise TCO', 400)):
+        f = p('fonts', 'tco', fn + '.woff')
+        if os.path.exists(f):
+            css += (f"@font-face{{font-family:'{fam}';font-weight:{w};font-style:normal;"
+                    f"src:url(data:font/woff;base64,{b64(f)}) format('woff');}}\n")
+    return css
+
+
+def tco_assets():
+    """Vector icons and stickers of the Together & Co. menus (src/assets/tco/)."""
+    icons = json.load(open(p('assets', 'tco', 'icons.json'), encoding='utf-8')) if os.path.exists(p('assets', 'tco', 'icons.json')) else {}
+    st = p('assets', 'tco', 'stickers.svg')
+    svg = open(st, encoding='utf-8').read() if os.path.exists(st) else ''
+    svg = svg.replace('width="216.80" height="154.50"', 'width="100%" height="100%"', 1) if svg else ''
+    art = {}
+    for f in sorted(glob.glob(p('assets', 'tco', '*.svg'))):
+        nm = os.path.splitext(os.path.basename(f))[0]
+        if nm != 'stickers':
+            art[nm] = open(f, encoding='utf-8').read()
+    return {'icons': icons, 'stickers': svg, 'art': art}
+
+
 def fonts_css():
-    css = carot_css() + tgy_css() + tag_css()
+    css = carot_css() + tgy_css() + tag_css() + tco_css()
     # Readex Pro: headings, prices and Arabic (variable weight)
     for sub, rng in (('arabic', ARAB), ('latin', LAT), ('latin-ext', LATEXT)):
         css += ff('Readex V', font(f'readex-pro-{sub}-wght-normal.woff2'), f'font-weight:160 700;unicode-range:{rng};')
@@ -109,14 +136,14 @@ def build(standalone=None, share_links=None):
     """standalone: a menu id -> a page with only that menu (no hotel / outlet / menu screens)."""
     head = read('app_head.html').replace('/*FONTS*/', fonts_css())
     data = read('data', 'studio.json')
-    pre = 'const STUDIO=' + data + ';\nconst LOGO_FILES=' + json.dumps(logo_files()) + ';\n'
+    pre = 'const STUDIO=' + data + ';\nconst LOGO_FILES=' + json.dumps(logo_files()) + ';\nconst TCO_ASSETS=' + json.dumps(tco_assets()) + ';\n'
     if standalone:
         pre += 'const STANDALONE=' + json.dumps({'menu': standalone}) + ';\n'
         trim = f'for(const k in SEED_MENUS)if(k!=={json.dumps(standalone)})delete SEED_MENUS[k];\n'
     else:
         pre += 'const STANDALONE=null;\nconst SHARE_LINKS=' + json.dumps(share_links or {}) + ';\n'
         trim = ''
-    js = pre + '\n'.join([read('seed.js'), trim, read('engine.js'), read('buffet_engine.js'), read('sync.js'), read('app.js')])
+    js = pre + '\n'.join([read('seed.js'), trim, read('engine.js'), read('tco_engine.js'), read('buffet_engine.js'), read('sync.js'), read('app.js')])
     return head + '<script>\n' + js + '\n</script>\n</body>\n</html>\n'
 
 

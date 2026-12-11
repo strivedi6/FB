@@ -35,7 +35,8 @@ function legendHtml(m,S){if(S.tags===false||S.legend===false)return '';
 
 /* page sizes (pt). s = type scale, m = outer margin */
 const SIZES={a3:{w:841.89,h:1190.55,m:56,s:1.12,label:'A3 · 297 × 420 mm'},a4:{w:595.28,h:841.89,m:46,s:1,label:'A4 · 210 × 297 mm'},a5:{w:419.53,h:595.28,m:34,s:.9,label:'A5 · 148 × 210 mm'},
-  dl:{w:280.63,h:595.28,m:26,s:.84,label:'DL · 99 × 210 mm'}};
+  dl:{w:280.63,h:595.28,m:26,s:.84,label:'DL · 99 × 210 mm'},
+  tco:{w:813.54,h:1133.86,m:80,s:1,label:'287 × 400 mm · Together & Co.'}};
 const dimsOf=m=>T[m.template].dims(m);
 /* price columns of a section: 'Country | Glass | Bottle' (3 parts) or 'Small | Large' (2 parts); prices in an item are 'glass | bottle' */
 function colsOf(sec){const t=String(sec&&sec.colsText||'').trim();if(!t)return null;const p=t.split('|').map(s=>s.trim());
@@ -130,6 +131,7 @@ T.menu={
   });
   return pages;},
  render(m){
+  if(m.settings.theme==='tco')return T.tco.render(m);
   const S=m.settings,Z=SIZES[S.size]||SIZES.a4,W=Z.w,H=Z.h,RP=rioP(S),k=RP?1:Z.s*({xs:.8,small:.92,regular:1,large:1.1}[S.textSize]||1);
   const mg=RP?RP.mx:Z.m+(S.border?12:0);;const ink=this.ink(m),ar=!!S.arabic,o=outletOf(m),hot=hotelOf(m);
   const cols=(S.size==='dl')?1:(+S.columns===2?2:1),cg=cols>1?(RP?RP.cg:22):0,colW=(W-2*mg-cg*(cols-1))/cols,innerW=W-2*mg;
